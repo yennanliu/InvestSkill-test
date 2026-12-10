@@ -1,6 +1,68 @@
 {
   "runs": [
     {
+      "ticker": "SOXQ",
+      "name": "Invesco PHLX Semiconductor ETF",
+      "kind": "etf",
+      "mode": "etf-analysis · 4 modules",
+      "date": "2026-12-10",
+      "provider": "gemini",
+      "model": "gemini-3.6-flash",
+      "skill_version": "1.15.0",
+      "skill_commit": "4d61af4ae5545a8fae8a78642c4f1a56ea3a20ec",
+      "page": "20261210/show_case.html",
+      "source_md": "output/showcase_live/soxq/full_report_2026-12-10_gemini-3.6-flash.md",
+      "modules": [
+        {
+          "slug": "etf-analysis",
+          "label": "ETF 分析",
+          "status": "ok",
+          "signal": "BULLISH",
+          "action": "BUY",
+          "confidence": "MEDIUM",
+          "horizon": "LONG-TERM",
+          "score": 9.2
+        },
+        {
+          "slug": "technical-analysis",
+          "label": "技術分析",
+          "status": "ok",
+          "signal": "NEUTRAL",
+          "action": "HOLD",
+          "confidence": "MEDIUM",
+          "horizon": "SHORT-TERM",
+          "score": 4.5
+        },
+        {
+          "slug": "sector-analysis",
+          "label": "產業板塊分析",
+          "status": "ok",
+          "signal": "BULLISH",
+          "action": "BUY",
+          "confidence": "MEDIUM",
+          "horizon": "MEDIUM-TERM",
+          "score": 6.5
+        },
+        {
+          "slug": "economics-analysis",
+          "label": "總體經濟分析",
+          "status": "ok",
+          "signal": "NEUTRAL",
+          "action": "HOLD",
+          "confidence": "MEDIUM",
+          "horizon": "MEDIUM-TERM",
+          "score": 5.5
+        }
+      ],
+      "signal": "BULLISH",
+      "action": "BUY",
+      "confidence": "MEDIUM",
+      "horizon": "LONG-TERM",
+      "score": 6.4,
+      "mean_score": 6.42,
+      "mean_n": 4
+    },
+    {
       "ticker": "AVAV",
       "name": "AeroVironment, Inc.",
       "kind": "stock",
