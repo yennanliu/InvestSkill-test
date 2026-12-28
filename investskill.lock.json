@@ -1,7 +1,7 @@
 {
   "repo": "https://github.com/yennanliu/InvestSkill.git",
-  "commit": "35d68f92c0cbde9ac3b55b16b0d42cf5f4eb4ba3",
-  "commit_date": "2026-11-15",
+  "commit": "b21b83d1db1b55f11fefa74f9a91ac1cc0c8d771",
+  "commit_date": "2026-12-28",
   "version": "1.15.0",
   "files": {
     "prompts/10k-digest.md": "62e6b6c4982cda9e67db8d02d5f45d7ddf79e23c235ada5b686c12b02e709351",
@@ -30,7 +30,7 @@
     "prompts/options-analysis.md": "ad42bb91717d5b8afcee0933f3918b3a0ad944afaffa910c828c17e738b11118",
     "prompts/portfolio-review.md": "48bb1a3ec57c5d50b9515a02aa1feb0f48c084304580c3e05627ee1d800543f2",
     "prompts/position-ladder.md": "b84a55cdbbf00edbf12ea46d8ff798f1461d121e8a474b6d544075538aab6dd7",
-    "prompts/report-generator.md": "0d27ac33def429e644acd18b58520ce002b80f432e6c8917b3394c3af2fe865a",
+    "prompts/report-generator.md": "08c3b73e3ac03f2efefb3fc167dc336a71249f56b1faeabbadb95a9d25a94ba2",
     "prompts/research-bundle.md": "c1c885c0f5846527aa4a11d3aaf8ceb3f68a1b8e54ef578d6d78eb0082e1dcd3",
     "prompts/result-validator.md": "3d787ce030c123757d5f7100ae098ea497183ba8beaf2634d70341e42f42cbbc",
     "prompts/risk-stress-test.md": "47ccc4e9c81e7c10b6fb7f202c9e09f4bd234924e70de73693b432ed65b7fc22",
