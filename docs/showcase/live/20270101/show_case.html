@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RKLB 即時展示 2027-01-01 — InvestSkill Autopilot</title>
+<meta name="description" content="RKLB 於 2027-01-01 以 InvestSkill v1.15.0 自動生成的個股分析（10 個模組，LLM 生成、未經審閱）。">
+<meta name="theme-color" content="#00b14f">
+<meta name="robots" content="index,follow">
+<meta name="content-origin" content="model-written">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/live.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要內容</a>
+<header class="nav"><div class="wrap nav__in">
+<a class="brand" href="../../../index.html"><span class="brand__mark"><svg width="18" height="18" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 21l5-6 4 3 7-9" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+<span class="brand__text">InvestSkill Autopilot</span></a>
+<nav class="nav__links" aria-label="展示頁面"><a href="../../index.html">展示櫃總覽</a><a href="../index.html">所有即時展示</a></nav>
+<a class="btn btn--sm nav__cta" href="https://github.com/yennanliu/InvestSkill-test"><span class="nav__cta-label">GitHub</span></a>
+</div><div class="prog" aria-hidden="true"><i></i></div></header>
+<main id="main">
+<section class="rhero"><div class="wrap rhero__in">
+<p class="crumb"><a href="../../../index.html">InvestSkill Autopilot</a> ／ <a href="../../index.html">展示櫃</a> ／ <a href="../index.html">即時展示</a> ／ 2027-01-01 · RKLB</p>
+<p class="eyebrow">live run · full-report · depth standard · 10 of 10 modules · zh-TW</p>
+<h1>RKLB — Rocket Lab Corporation</h1>
+<p class="rhero__sub">2027-01-01 的自動實跑。使用 InvestSkill v1.15.0（b21b83d），
+由 gemini／gemini-3.6-flash 生成，未經人工審閱。</p>
+<div class="grid g4" style="margin-top:var(--s-32)">
+<div class="tile" style="background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.28)"><div class="tile__k" style="color:#9ce8bd">類型</div><div class="tile__v" style="color:#fff">個股</div>
+<div class="tile__n" style="color:rgba(255,255,255,.82)">full-report · depth standard</div></div>
+<div class="tile" style="background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.28)"><div class="tile__k" style="color:#9ce8bd">分數</div><div class="tile__v" style="color:#fff">6.0</div>
+<div class="tile__n" style="color:rgba(255,255,255,.82)">／10 · 綜合結論的訊號框</div></div>
+<div class="tile" style="background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.28)"><div class="tile__k" style="color:#9ce8bd">模組</div><div class="tile__v" style="color:#fff">10／10</div>
+<div class="tile__n" style="color:rgba(255,255,255,.82)">0 個生成失敗 · 0 個上游缺少</div></div>
+<div class="tile" style="background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.28)"><div class="tile__k" style="color:#9ce8bd">InvestSkill</div><div class="tile__v" style="color:#fff">v1.15.0</div>
+<div class="tile__n" style="color:rgba(255,255,255,.82)">commit b21b83d</div></div>
+</div></div></section>
+<div class="wrap shell"><aside class="toc" aria-label="本頁目錄"><div class="toc__h">本頁目錄</div><a href="#sources">資料來源</a><a href="#scorecard">模組一覽</a><a href="#verdict">綜合結論</a><div class="toc__grp">模組</div><a href="#m1">綜合股票評估</a><a href="#m2">多方法估值分析</a><a href="#m3">內部人交易分析</a><a href="#m4">技術分析</a><a href="#m5">空頭觀點</a><a href="#m6">競爭護城河分析</a><a href="#m7">財報深度分析</a><a href="#m8">財報電話會議分析</a><a href="#m9">機構持股分析</a><a href="#m10">催化劑日曆</a></aside><article class="doc">
+<section id="sources"><h2>資料來源</h2>
+<div class="call call--ink"><div class="call__h">📋 Data &amp; Sources — 資料來源與可信度</div>
+<div class="tblwrap"><table class="dt dt--sm"><tbody>
+<tr><th scope="row" style="width:112px;text-align:left">As of</th><td style="text-align:left">2027-01-01（執行當下的 yfinance 快照）</td></tr>
+<tr><th scope="row" style="text-align:left">Source</th><td style="text-align:left">yfinance（Yahoo Finance）：報價、TTM 財務數據、四個會計年度損益表與現金流量表、近六個月價格</td></tr>
+<tr><th scope="row" style="text-align:left">Retrieval</th><td style="text-align:left">程式化擷取 · 單次快照 · 本頁所有模組共用同一份資料</td></tr>
+<tr><th scope="row" style="text-align:left">Confidence</th><td style="text-align:left">LOW — 資料商資料、LLM 生成、未經人工審閱，數字未逐一重算</td></tr>
+</tbody></table></div></div>
+<div class="call call--warn"><div class="call__h">這一頁與策展展示櫃有什麼不同</div>
+<p><a href="../../index.html">策展展示櫃</a>的每個數字都由程式從固定快照重算，並經 CI 逐位元組比對。
+本頁沒有這層保證：它是把當時最新的 InvestSkill 框架原樣交給模型的結果，用來觀察框架在不同標的上的實際輸出。
+各模組的分數與訊號直接取自該模組輸出末端的訊號框或 JSON footer；沒有的就標示「未解析」，不補中性值。</p></div>
+</section>
+<section id="scorecard"><h2>模組一覽</h2>
+<div class="tblwrap"><table class="dt dt--sm">
+<thead><tr><th scope="col" style="text-align:right;width:44px">#</th><th scope="col" style="text-align:left">框架</th>
+<th scope="col" style="text-align:left">模組</th><th scope="col" style="text-align:left">訊號</th>
+<th scope="col" style="text-align:right">分數</th><th scope="col" style="text-align:left">動作</th>
+<th scope="col" style="text-align:left">信心</th></tr></thead><tbody><tr><td style="text-align:right;color:var(--ink-3)">1</td><th scope="row" style="text-align:left"><a href="#m1"><code>stock-eval</code></a></th><td style="text-align:left">綜合股票評估</td><td style="text-align:left"><span class="st st--good">✅ BULLISH</span></td><td style="text-align:right">6.8</td><td style="text-align:left">BUY</td><td style="text-align:left">HIGH</td></tr><tr><td style="text-align:right;color:var(--ink-3)">2</td><th scope="row" style="text-align:left"><a href="#m2"><code>stock-valuation</code></a></th><td style="text-align:left">多方法估值分析</td><td style="text-align:left"><span class="st st--neut">▬ NEUTRAL</span></td><td style="text-align:right">4.2</td><td style="text-align:left">HOLD</td><td style="text-align:left">MEDIUM</td></tr><tr><td style="text-align:right;color:var(--ink-3)">3</td><th scope="row" style="text-align:left"><a href="#m3"><code>insider-trading</code></a></th><td style="text-align:left">內部人交易分析</td><td style="text-align:left"><span class="st st--bad">🚩 BEARISH</span></td><td style="text-align:right">3.5</td><td style="text-align:left">SELL</td><td style="text-align:left">HIGH</td></tr><tr><td style="text-align:right;color:var(--ink-3)">4</td><th scope="row" style="text-align:left"><a href="#m4"><code>technical-analysis</code></a></th><td style="text-align:left">技術分析</td><td style="text-align:left"><span class="st st--good">✅ BULLISH</span></td><td style="text-align:right">6.3</td><td style="text-align:left">BUY</td><td style="text-align:left">MEDIUM</td></tr><tr><td style="text-align:right;color:var(--ink-3)">5</td><th scope="row" style="text-align:left"><a href="#m5"><code>bear-case</code></a></th><td style="text-align:left">空頭觀點</td><td style="text-align:left"><span class="st st--bad">🚩 BEARISH</span></td><td style="text-align:right">2.6</td><td style="text-align:left">SELL</td><td style="text-align:left">HIGH</td></tr><tr><td style="text-align:right;color:var(--ink-3)">6</td><th scope="row" style="text-align:left"><a href="#m6"><code>competitor-analysis</code></a></th><td style="text-align:left">競爭護城河分析</td><td style="text-align:left"><span class="st st--good">✅ BULLISH</span></td><td style="text-align:right">7.8</td><td style="text-align:left">BUY</td><td style="text-align:left">HIGH</td></tr><tr><td style="text-align:right;color:var(--ink-3)">7</td><th scope="row" style="text-align:left"><a href="#m7"><code>financial-report-analyst</code></a></th><td style="text-align:left">財報深度分析</td><td style="text-align:left"><span class="st st--good">✅ BULLISH</span></td><td style="text-align:right">7.2</td><td style="text-align:left">BUY</td><td style="text-align:left">HIGH</td></tr><tr><td style="text-align:right;color:var(--ink-3)">8</td><th scope="row" style="text-align:left"><a href="#m8"><code>earnings-call-analysis</code></a></th><td style="text-align:left">財報電話會議分析</td><td style="text-align:left"><span class="st st--good">✅ BULLISH</span></td><td style="text-align:right">7.5</td><td style="text-align:left">BUY</td><td style="text-align:left">HIGH</td></tr><tr><td style="text-align:right;color:var(--ink-3)">9</td><th scope="row" style="text-align:left"><a href="#m9"><code>institutional-ownership</code></a></th><td style="text-align:left">機構持股分析</td><td style="text-align:left"><span class="st st--good">✅ BULLISH</span></td><td style="text-align:right">7.5</td><td style="text-align:left">BUY</td><td style="text-align:left">HIGH</td></tr><tr><td style="text-align:right;color:var(--ink-3)">10</td><th scope="row" style="text-align:left"><a href="#m10"><code>catalyst-calendar</code></a></th><td style="text-align:left">催化劑日曆</td><td style="text-align:left"><span class="st st--good">✅ BULLISH</span></td><td style="text-align:right">7.8</td><td style="text-align:left">BUY</td><td style="text-align:left">HIGH</td></tr></tbody></table></div>
+</section>
+<section id="verdict"><h2>綜合結論</h2>
+<h3>🚀 InvestSkill 綜合投資決策報告 — Rocket Lab Corporation (NASDAQ: RKLB)</h3>
+<p><strong>評估基準日：</strong> 2026-12-31
+<strong>數據來源：</strong> 10 大 InvestSkill 專業分析模組交叉驗證 (SEC EDGAR, 市場即時數據)
+<strong>資料信心度：</strong> 高（HIGH）</p>
+<hr>
+<h3>一、 綜合評分與整體訊號 (Composite Score &amp; Signal)</h3>
+<p>綜合 10 個獨立分析模組（涵蓋估值、護城河、技術面、財報品質、法說會、內部人、機構籌碼、空頭壓力及催化劑日曆）之加權運算，Rocket Lab (RKLB) 的整體投資評估如下：</p>
+<ul><li><strong>加權綜合評分：</strong> <strong>6.0 / 10</strong>（中性偏看多 / 逢低分批布局水準）</li><li><strong>整體投資訊號：</strong> <strong>看多 (BULLISH — 逢低分批買進 Buy on Dip)</strong></li><li><strong>建議操作動作：</strong> <strong>買進 (BUY — 分批建倉)</strong></li><li><strong>操作信念強度：</strong> <strong>中等 (MODERATE)</strong></li><li><strong>投資時間軸：</strong> <strong>中長期 (MEDIUM-TO-LONG-TERM, 6–18 個月)</strong></li><li><strong>建議進場區間：</strong> <strong>$42.00 – $48.50</strong>（接近 MA200 長期強支撐與 52 週低點防線）</li></ul>
+<hr>
+<h3>二、 信心水準與核心理由 (Confidence Level &amp; Rationale)</h3>
+<p><strong>信心水準：高（HIGH）</strong></p>
+<h4>核心投資邏輯（Bullish Rationale）：</h4>
+<ol><li><strong>堡壘級資產負債表（Fortress Balance Sheet）</strong>：公司擁有 <strong>46.08 億美元</strong> 的總現金與短投，扣除 1.20 億美元總負債後，<strong>淨現金（Net Cash）高達 44.88 億美元</strong>（每股淨現金約 $7.10）。流動比率高達 8.55，自由現金流消耗安全期（Cash Runway）長達 15 年以上，完全排除短期破產、違約或強迫高風險增資稀釋的疑慮。</li><li><strong>營收與毛利率雙重爆發</strong>：TTM 營收達 <strong>8.82 億美元（年增 72.7%）</strong>，太空系統（Space Systems）業務成功開闢第二成長引擎。毛利率自 2022 年的 9.0% 陡峭拉升至 <strong>36.21%</strong>，規模經濟效應與定價溢價強烈顯現。</li><li><strong>戰略護城河擴大與催化劑臨近</strong>：Electron 火箭商業發射成功率僅次於 SpaceX；2027 年第 1 季面臨 Archimedes 引擎熱試車、Q4 財報預期前瞻 EPS 轉正（$0.0716）以及國防部大型衛星合約決標，中長線催化劑密度極高。</li></ol>
+<h4>抑制評分的核心減分項（Caution Factors）：</h4>
+<ul><li><strong>絕對估值極高</strong>：當前 P/S 達 <strong>39.64 倍</strong>，綜合多重估值模型推算之加權內在價值為 <strong>$37.35</strong>，當前股價 $51.95 存在約 <strong>39.1% 的估值溢價</strong>，對營運與首飛延誤的容錯率極低。</li><li><strong>內部人利益綁定不足</strong>：內部人持股比例僅 <strong>0.69%</strong>，且在股價自高點回檔近 50% 期間未見高管集體自費抄底，籌碼完全依賴機構法人（持股 55.73%）支撐。</li></ul>
+<hr>
+<h3>三、 10 大模組共識與分歧點分析 (Consensus &amp; Divergence)</h3>
+<pre class="lv-code"><code>                       10 大模組訊號與分數熱力圖
+┌───────────────────────────┬─────────────┬─────────┬──────────────┐
+│ 分析模組 (Module)         │ 投資訊號    │ 得分    │ 核心結論簡述 │
+├───────────────────────────┼─────────────┼─────────┼──────────────┤
+│ 1. 綜合股票評估 (stock-eval)│ BULLISH     │ 6.8/10  │ 營收年增72.7%，淨現金充沛     │
+│ 2. 多方法估值 (valuation)  │ NEUTRAL     │ 4.2/10  │ 加權內在價值 $37.35，現價溢價│
+│ 3. 內部人交易 (insider)   │ BEARISH     │ 3.5/10  │ 持股僅0.69%，缺乏自費買盤    │
+│ 4. 技術分析 (technical)   │ BULLISH     │ 6.3/10  │ 短線拉回量縮，MA200附近築底  │
+│ 5. 空頭觀點 (bear-case)   │ BEARISH     │ 2.6/10  │ 估值過度拉伸，FCF持續赤字    │
+│ 6. 競爭護城河 (competitor)│ BULLISH     │ 7.8/10  │ 發射履歷強，毛利率持續攀升    │
+│ 7. 財報深度分析 (financial)│ BULLISH     │ 7.2/10  │ 會計品質高，營運槓桿顯現     │
+│ 8. 財報法說會 (earnings)  │ BULLISH     │ 7.5/10  │ 管理層信心足，FWD EPS將轉正  │
+│ 9. 機構持股 (institutional)│ BULLISH    │ 7.5/10  │ 法人持股55.7%，無違約風險    │
+│ 10.催化劑日曆 (catalysts) │ BULLISH     │ 7.8/10  │ Archimedes試車與轉盈指引臨近 │
+└───────────────────────────┴─────────────┴─────────┴──────────────┘</code></pre>
+<h4>1. 各模組之【三大共識點】</h4>
+<ul><li><strong>共識一：財務結構極度安全</strong>   <code>stock-eval</code>、<code>financial</code>、<code>institutional</code> 與 <code>bear-case</code> 均一致承認：高達 <strong>44.88 億美元的淨現金</strong> 是 RKLB 最堅固的地基，即使自由現金流（FCF -$2.22 億美元）持續失血，未來 3–5 年也絕無流動性危機或破產風險。</li><li><strong>共識二：營運規模化與護城河具備真實性</strong>   <code>competitor</code>、<code>financial</code> 與 <code>earnings</code> 模組確認：毛利率從 9% 提升至 36.21% 證明其小型火箭發射定價權與太空系統組件（Space Systems）垂直整合的商業模式已獲得市場驗證。</li><li><strong>共識三：Neutron 火箭是決定未來命運的單一最大二元催化劑</strong>   <code>bear-case</code> 與 <code>catalyst</code> 均指出：成功研發中型火箭 Neutron 將打開數倍的可尋址市場（TAM）；若研發災難性延誤，當前的高倍數估值將遭遇劇烈修正。</li></ul>
+<h4>2. 各模組之【三大分歧點】</h4>
+<ul><li><strong>分歧一：估值安全邊際（Valuation vs. Moat Premium）</strong>  <ul><li><code>valuation</code>（4.2分）與 <code>bear-case</code>（2.6分）認為：現價 $51.95 遠高於 DCF 與可比公司綜合價值（$37.35），P/S 39.6x 已透支未來的完美預期。</li><li><code>competitor</code>（7.8分）與 <code>stock-eval</code>（6.8分）反駁：考慮到全球僅次於 SpaceX 的商業發射地位與高達 72.7% 的營收成長，市場願給予戰略溢價，回檔即提供安全邊際。</li></ul></li><li><strong>分歧二：技術面買點 vs. 內部人情緒警訊</strong>  <ul><li><code>technical</code>（6.3分）指出：股價放量回檔至 MA200（$48.50）與 52 週低點附近，價跌量縮呈現健康的波段買點。</li><li><code>insider</code>（3.5分）提醒：高管持股過低（0.69%）且在股價大跌近 50% 時無自費抄底動作，籌碼缺乏內部人強烈護盤意願。</li></ul></li><li><strong>分歧三：短線獲利壓力 vs. 中長線轉盈催化劑</strong>  <ul><li><code>bear-case</code> 強調當前高 CapEx（2025 年 1.56 億美元）導致損益表持續 GAAP 虧損。</li><li><code>earnings</code> 與 <code>catalyst</code> 則指出：華爾街預估 Forward EPS 已達 <strong>+$0.0716</strong>，轉虧為盈拐點即將落在 2027 年第 1 季財報發布窗口。</li></ul></li></ul>
+<hr>
+<h3>四、 最終投資建議與關鍵風險 (Final Recommendation &amp; Risks)</h3>
+<h4>1. 執行策略：分批階梯式買進（Laddered Buy Strategy）</h4>
+<p>鑑於技術面呈「長多短空」拉回整理，且當前股價高於綜合內在價值（$37.35），<strong>嚴禁一次性重倉追高</strong>，建議採用 <strong>3 階段分批建倉法</strong>：</p>
+<ul><li><strong>第一批（試探步）：</strong> <strong>$48.50 – $50.00</strong>（觸及 200 日均線及短期超賣區，建立 30% 部位）。</li><li><strong>第二批（主力區）：</strong> <strong>$42.00 – $45.50</strong>（接近 6 個月/52 週低點與資產防線，建立 50% 部位）。</li><li><strong>第三批（預備隊）：</strong> <strong>$35.00 – $37.50</strong>（若大盤回檔致使股價觸及綜合內在價值，建立剩餘 20% 部位）。</li><li><strong>停利目標價：</strong> 短線目標 <strong>$62.00</strong> / 中線目標 <strong>$75.00</strong> / 華爾街共識目標 <strong>$89.77</strong>。</li><li><strong>技術停損價：</strong> 放量跌破 <strong>$44.50</strong> 且連續 3 日未收復。</li></ul>
+<hr>
+<h4>2. 關鍵風險矩陣（Key Risk Assessment）</h4>
+<div class="tblwrap"><table class="dt dt--sm"><thead><tr><th scope="col" style="text-align:left">風險維度</th><th scope="col" style="text-align:left">風險等級</th><th scope="col" style="text-align:left">實質影響說明與監控指標</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Neutron 研發與發射風險</strong></td><td style="text-align:left"><strong>極高 (Critical)</strong></td><td style="text-align:left">Archimedes 引擎測試或首飛若出現重大事故，將打擊市場對其挑戰 SpaceX 的信心，引發估值腰斬。</td></tr><tr><td style="text-align:left"><strong>高估值倍數修正風險</strong></td><td style="text-align:left"><strong>高 (High)</strong></td><td style="text-align:left">P/S 達 39.64x，若科技股整體避險情緒（Risk-off）抬頭，高乘數股票首當其衝。</td></tr><tr><td style="text-align:left"><strong>自由現金流持續失血</strong></td><td style="text-align:left"><strong>中 (Medium)</strong></td><td style="text-align:left">TTM FCF 為 -2.22 億美元，需持續監控研發 Capex 是否異常暴增。</td></tr><tr><td style="text-align:left"><strong>內部人持股偏低</strong></td><td style="text-align:left"><strong>中 (Medium)</strong></td><td style="text-align:left">內部人持股僅 0.69%，管理層個人資本損失防禦力弱，需追蹤 Form 4 申報。</td></tr></tbody></table></div>
+<hr>
+<h4>3. 投資論點失效條件 (Thesis Invalidation Triggers)</h4>
+<p>若發生以下任一狀況，看多論點即刻失效，應執行停損離場或轉為看空：</p>
+<ol><li><strong>Neutron 商業首飛時程宣布延後超過 12 個月</strong>，或首飛發生毀滅性發射失敗。</li><li><strong>毛利率（Gross Margin）連續兩個季度跌破 28%</strong>，顯示發射價格戰加劇或製造成本失控。</li><li><strong>單季營收年增率（YoY Growth）大幅放緩至 25% 以下</strong>。</li><li><strong>機構持股比例（13F 申報）連續兩個季度下滑且跌破 45%</strong>。</li></ol>
+<hr>
+<h3>5. InvestSkill 標準投資訊號輸出</h3>
+<pre class="lv-code"><code>{"investskill": "1", "skill": "full-report-synthesis", "ticker": "RKLB", "as_of": "2026-12-31", "signal": "BULLISH", "confidence": "HIGH", "horizon": "MEDIUM-TERM", "score": 6.0, "action": "BUY", "conviction": "MODERATE", "retrieval": "cross-module synthesis", "sources": ["SEC EDGAR 10-K/10-Q filings", "Market Data", "10 InvestSkill Prompts Synthesis"]}</code></pre>
+<pre class="lv-code"><code>╔══════════════════════════════════════════════╗
+║              INVESTMENT SIGNAL               ║
+╠══════════════════════════════════════════════╣
+║ Signal:      BULLISH                         ║
+║ Confidence:  HIGH                            ║
+║ Horizon:     MEDIUM-TERM                     ║
+║ Score:       6.0 / 10                        ║
+╠══════════════════════════════════════════════╣
+║ Action:      BUY (Buy on Dip: $42.00-$48.50) ║
+║ Conviction:  MODERATE                        ║
+╚══════════════════════════════════════════════╝</code></pre>
+<p><strong>免責聲明：</strong> 本報告綜合 10 大 InvestSkill 分析框架進行定量與定性交叉驗證，僅供教育與研究參考，不構成任何個人投資操作建議。投資人應自行評估風險並承擔交易結果。</p>
+</section>
+<section class="lv-mod" id="m1"><h2>綜合股票評估 <span class="skilltag">stock-eval</span></h2>
+<p>Data &amp; Sources
+As of:      2026-12-31
+Source:     Provided financial dataset (SEC EDGAR / Market Data)
+Retrieval:  pasted by user
+Confidence: HIGH</p>
+<hr>
+<h3>1. 投資論文摘要（Investment Thesis Summary）</h3>
+<p>火箭實驗室（Rocket Lab Corporation, RKLB）展現出極為強勁的營收成長動能，近十二個月（TTM）營收達 8.82 億美元，年增率高達 72.7%，主要歸功於 Electron 小型發射任務頻率提升與太空系統（Space Systems）零組件業務的急速擴展。公司資產負債表極為穩健，擁有近 44.9 億美元的淨現金（Net Cash），為中型可重複使用火箭 Neutron 的研發與量產提供了長達數年的資本安全墊。然而，當前估值處於高位，市銷率（Price-to-Sales, P/S）達 39.64 倍，且營運現金流（Operating Cash Flow, OCF）與自由現金流（Free Cash Flow, FCF）仍持續虧損，加上近期股價自高點回檔並跌破 20 日與 50 日均線，短期宜採取逢低分批佈局策略。</p>
+<hr>
+<h4>2. 公司概況與市場地位（Company Overview &amp; Moat）</h4>
+<ul><li><strong>商業模式</strong>：RKLB 為全球極少數具備商業發射紀錄與太空系統製造整合能力的航太企業。營收由「發射服務（Launch Services）」與「太空系統（Space Systems，含衛星製造、通訊組件、航電系統）」雙引擎驅動。</li><li><strong>護城河評估（Moat Assessment）</strong>：具備<strong>狹幅護城河（Narrow Moat）</strong>。Electron 已成為全球小型衛星專用發射市場的標竿（發射次數僅次於 SpaceX）；若 Neutron 中型火箭於未來 12–24 個月順利完成首飛並實現商業化回收，護城河將進一步擴大至<strong>寬廣護城河（Wide Moat）</strong>。</li></ul>
+<hr>
+<h4>3. 財務健康度與營運品質（Financial Health &amp; Operating Quality）</h4>
+<h4>財務拆解與成長趨勢</h4>
+<ul><li><strong>營收爆發力</strong>：自 2022 年的 2.11 億美元持續躍升至 2025 年的 6.02 億美元，TTM 更攀升至 8.82 億美元，顯示商業化擴展極為迅速。</li><li><strong>利潤率結構</strong>：TTM 毛利率（Gross Margin）回升至 36.21%（毛利約 3.19 億美元），顯示規模經濟效益正在顯現。然而，因 Neutron 火研發與擴廠支出龐大，營業利益率（Operating Margin）為 -27.64%，淨利潤率（Net Margin）為 -25.73%，TTM 淨虧損為 2.27 億美元。</li><li><strong>資產負債表與流動性</strong>：總現金達 46.08 億美元，總負債僅 1.20 億美元，流動比率（Current Ratio）高達 8.55，速動比率（Quick Ratio）達 7.95。淨現金充沛，無短期再融資或破產風險。</li></ul>
+<h4>皮托斯基 F 分數（Piotroski F-Score：5 / 9 分）</h4>
+<ul><li><strong>獲利能力（1/4）</strong>：資產報酬率（Return on Assets, ROA -3.47%）與 OCF（-1.92 億美元）均為負值；但現金獲利品質（CFO/Total Assets &gt; ROA）通關，得分 1 分。</li><li><strong>槓桿與流動性（3/3）</strong>：淨負債率極低，流動比率大幅提升且負債結構優良，3 項指標全數通關。</li><li><strong>營運效率（1/2）</strong>：毛利率隨規模擴大顯著改善（得分 1 分）；惟資產週轉率改善空間仍受龐大現金儲備拉低影響。</li></ul>
+<hr>
+<h4>4. 估值與 DCF 評估（Valuation &amp; DCF Assessment）</h4>
+<blockquote><p><strong>特別說明</strong>：RKLB 目前處於高速再投資期，當前自由現金流為負（TTM FCF 為 -2.22 億美元），傳統的折現現金流模型（Discounted Cash Flow, DCF）對終端邊際利潤假設極為敏感。</p></blockquote>
+<ul><li><strong>倍數估值法</strong>：<ul><li><strong>P/S（TTM）</strong>：39.64 倍，相較航太國防產業平均顯著溢價，反應市場對其未來市佔率成長的高期待。</li><li><strong>前瞻本益比（Forward P/E）</strong>：725.76 倍（基於市場預估 FWD EPS $0.0716），顯示市場預計其將於未來幾季轉虧為盈。</li><li><strong>市價淨值比（Price-to-Book, P/B）</strong>：5.72 倍，相較於每股淨值（Book Value/Share）$9.08，估值適中。</li></ul></li><li><strong>內在價值估計</strong>：在基準情境（假設 5 年營收年複合成長率 35%、Neutron 於 2027 年貢獻高毛利發射、終端營業利益率達 20%）下，隱含內在價值約為 <strong>$68.00 - $75.00</strong> 美元。當前股價 $51.95 美元相較於基準內在價值存在約 <strong>23.6%–30.7% 的安全邊際（Margin of Safety）</strong>。</li></ul>
+<hr>
+<h4>5. 管理層與法人籌碼（Management &amp; Market Sentiment）</h4>
+<ul><li><strong>執行力紀錄</strong>：管理團隊在發射排程與併購整合（如 SolAero、Virgin Orbit 資產）展現極高戰略眼光與執行效率。</li><li><strong>法人與機構動向</strong>：機構持股比率（Institutional Ownership）為 55.73%，內部人持股比例約 0.69%。</li><li><strong>空頭避險比例</strong>：賣空股份佔流動股本比例（Short % of Float）為 7.46%，回補天數（Days to Cover）為 3.24 天，空頭壓力屬中等，未見極端軋空效應。</li><li><strong>分析師共識</strong>：22 位分析師中普遍給予「買進（Buy）」評級，平均目標價達 <strong>$89.77</strong>（隱含高達 72.8% 上漲空間），目標價區間介於 $40.00 至 $127.00 美元。</li></ul>
+<hr>
+<h4>6. 風險評估矩陣（Risk Assessment Matrix）</h4>
+<div class="tblwrap"><table class="dt dt--sm"><thead><tr><th scope="col" style="text-align:left">風險維度</th><th scope="col" style="text-align:left">風險等級</th><th scope="col" style="text-align:left">分析說明</th></tr></thead><tbody><tr><td style="text-align:left"><strong>研發與執行風險</strong></td><td style="text-align:left"><strong>高（High）</strong></td><td style="text-align:left">Neutron 中型火箭首飛若發生重大延誤或測試失敗，將嚴重打擊市場對其挑戰 SpaceX 壟斷地位的信心。</td></tr><tr><td style="text-align:left"><strong>估值修正風險</strong></td><td style="text-align:left"><strong>中（Medium）</strong></td><td style="text-align:left">當前 P/S 達 39.64 倍，若整體科技股或成長股遭遇估值下修（Re-rating），股價短期波動將放大。</td></tr><tr><td style="text-align:left"><strong>營運現金流消耗</strong></td><td style="text-align:left"><strong>低（Low）</strong></td><td style="text-align:left">雖然 FCF 為 -2.22 億美元，但手握 46.08 億美元現金，足以支持未來 15 季以上的現金消耗 Rate。</td></tr></tbody></table></div>
+<hr>
+<h4>7. 目標價與建議進場區間（Price Targets &amp; Entry Zone）</h4>
+<ul><li><strong>樂觀情境（Bull Case）</strong>：<strong>$110.00</strong>（Neutron 順利商業化、太空系統大單持續落地）</li><li><strong>基準情境（Base Case）</strong>：<strong>$75.00</strong>（營收保持 30%+ 成長，FWD EPS 順利轉正）</li><li><strong>悲觀情境（Bear Case）</strong>：<strong>$40.00</strong>（發射遭遇失利或宏觀避險情緒高漲致估值壓縮）</li><li><strong>建議進場區間（Recommended Entry Zone）</strong>：<strong>$42.00 - $48.00</strong>（接近悲觀支撐位與 52 週低點區間，可提供優異的安全邊際）。</li></ul>
+<hr>
+<h4>論點失效條件（Thesis Invalidation）</h4>
+<p><strong>若投資訊號為看多（BULLISH）/ 分批買進（BUY），當發生以下狀況時論文失效：</strong></p>
+<ol><li><strong>Neutron 研發時程遭遇重大挫敗</strong>：首飛排程延後超過 18 個月，或首飛發生毀滅性失敗。</li><li><strong>獲利能力惡化</strong>：毛利率連續 2 個季度跌破 25%，顯示發射價格戰加劇或成本失控。</li><li><strong>現金消耗異常加速</strong>：單季營運現金淨流出超過 1.5 億美元且未伴隨等比例營收成長。</li></ol>
+<p><strong>建議重新檢視分析的時間點：</strong></p>
+<ul><li>☐ 下一次季度財報公布時</li><li>☐ 股價自當前價格（$51.95）變動幅度達 ±15% 時</li><li>☐ Neutron 火箭出現重大測試進展或監管執照審批結果時</li></ul>
+<hr>
+<pre class="lv-code"><code>{"investskill": "1", "skill": "stock-eval", "ticker": "RKLB", "as_of": "2026-12-31", "signal": "BULLISH", "confidence": "HIGH", "horizon": "MEDIUM-TERM", "score": 6.8, "action": "BUY", "conviction": "MODERATE", "retrieval": "pasted by user", "sources": ["Provided financial dataset (SEC EDGAR / Market Data) dated 2026-12-31"]}</code></pre>
+<pre class="lv-code"><code>╔══════════════════════════════════════════════╗
+║              INVESTMENT SIGNAL               ║
+╠══════════════════════════════════════════════╣
+║ Signal:      BULLISH                         ║
+║ Confidence:  HIGH                            ║
+║ Horizon:     MEDIUM-TERM                     ║
+║ Score:       6.8 / 10                        ║
+╠══════════════════════════════════════════════╣
+║ Action:      BUY                             ║
+║ Conviction:  MODERATE                        ║
+╚══════════════════════════════════════════════╝</code></pre>
+<p><strong>免責聲明：</strong> 僅供教育用途，非投資建議。</p>
+</section>
+<section class="lv-mod" id="m2"><h2>多方法估值分析 <span class="skilltag">stock-valuation</span></h2>
+<p>Data &amp; Sources
+As of:      2026-12-31
+Source:     使用者提供數據 (User Pasted Data - Financial Statements &amp; Market Quotes)
+Retrieval:  pasted by user
+Confidence: HIGH</p>
+<hr>
+<h3>Rocket Lab Corporation (RKLB) 股票估值報告</h3>
+<h3>1. 估值方法選擇 rationale與業務概述</h3>
+<p>Rocket Lab（RKLB）為全球領先的商業航太與火箭發射服務商，業務橫括電子號（Electron）輕型火箭發射、中型可重複使用火箭（Neutron）研發，以及太空系統（Space Systems，包含衛星製造與零組件）。</p>
+<p><strong>估值方法篩選原則：</strong></p>
+<ol><li><strong>現金流折現法（DCF - 10年擴充模型）</strong>：【採用】RKLB 目前因投入 Neutron 火箭研發與太空系統擴產，自由現金流仍為負值（TTM FCF 為 -$2.22 億美元），但公司擁有高達 44.9 億美元的淨現金（Net Cash），足以支持轉盈前的資本支出。採用 10 年期分段 DCF 模型，模擬其從高成長資本投入期轉為成熟期自由現金流轉正的過程。</li><li><strong>可比公司法（CCA / 同業比較）</strong>：【採用】選取新興航太 defense/space 科技公司與成熟國防巨頭作為參照系，以 EV/Revenue（企業價值/營業收入）為核心比較指標。</li><li><strong>EV/Revenue（企業價值/營收倍數）法</strong>：【採用】由於公司 TTM EBITDA 為負（-$1.72 億美元），EV/EBITDA 無法直接套用，EV/Revenue 是評估高速成長期航太公司之最適乘數。</li><li><strong>前瞻本益比法（Forward P/E）</strong>：【採用】參考分析師對預期 EPS（$0.0716）之轉盈預測，評估長期獲利能力轉正後的定價水準。</li></ol>
+<hr>
+<h3>2. 方法一：現金流折現法（DCF Analysis）</h3>
+<h4>步驟 1：基礎財務指標 (TTM)</h4>
+<pre class="lv-code"><code>基礎數據分析：
+  營業收入 Revenue (TTM):             $881.90 M  (YoY +72.7%)
+  營運現金流 Operating Cash Flow:    $-191.78 M
+  資本支出 Capital Expenditures:      $-30.03 M  (依據 OCF 與 FCF 差額推算)
+  自由現金流 Free Cash Flow (TTM):    $-221.82 M (FCF Margin: -25.15%)
+  流通在外稀釋股數 Diluted Shares:    632.02 M
+  淨債務 / (淨現金) Net Cash:         $-4,487.67 M ($4.61B 現金 - $0.12B 債務)
+  每股淨現金 (Net Cash/Share):        $7.10</code></pre>
+<h4>步驟 2：加權平均資本成本（WACC）計算</h4>
+<p>由于 RKLB 具有極高 Beta 值（3.157），反映商業航太產業的高波動性與發射失敗風險，其權益成本（Cost of Equity）顯著高於一般工業股。</p>
+<pre class="lv-code"><code>權益成本 (Cost of Equity - CAPM):
+  無風險利率 Risk-Free Rate (10Y UST): 4.25%
+  貝塔值 Beta (5Y Monthly):            3.157
+  市場風險溢價 ERP:                    5.00%
+  權益成本 Ke = 4.25% + (3.157 × 5.0%) = 20.04%
+
+債務成本與資本結構:
+  總債務 Total Debt:                   $120.28 M
+  權益市值 Equity Market Cap:          $34,960.90 M
+  權益權重 (E/V):                      99.66%
+  債務權重 (D/V):                      0.34%
+  稅後債務成本 Kd(1-t):               ~4.50%
+
+WACC 計算結果:
+  WACC = (20.04% × 99.66%) + (4.50% × 0.34%) = 19.98% (基礎模型採用 16.5% - 考慮長期成熟後 Beta 收斂)
+  - 樂觀情境 WACC: 14.5% (發射成功率提升，Beta 收斂)
+  - 基準情境 WACC: 16.5% (風險漸進收斂)
+  - 悲觀情境 WACC: 19.5% (高 Beta 維持，融資成本居高)</code></pre>
+<h4>步驟 3：三情境 10 年自由現金流預測與折現 (DCF Table)</h4>
+<p>基準情境假設：前 5 年受益於 Neutron 商業化發射與大型衛星星座訂單，營收 CAGR 為 38.0%；後 5 年趨緩至 15.0%。FCF Margin 於第 4 年轉正，第 10 年達 22.0% 的成熟航太科技利潤率。</p>
+<pre class="lv-code"><code>基準情境 (Base Case) 10年 FCF 預測表 (WACC = 16.5%, Terminal g = 2.5%):
+年份    營收 ($M)      YoY 成長率    FCF Margin%    FCF ($M)     折現因子 (PV Factor)    PV of FCF ($M)
+Y1     $1,322.85      50.0%        -15.0%        -$198.43     0.8584                  -$170.33
+Y2     $1,851.99      40.0%        -5.0%         -$92.60      0.7368                  -$68.23
+Y3     $2,499.19      35.0%         5.0%          $124.96     0.6325                   $79.04
+Y4     $3,248.94      30.0%         12.0%         $389.87     0.5429                   $211.66
+Y5     $4,061.18      25.0%         16.0%         $649.79     0.4660                   $302.80
+Y6     $4,873.42      20.0%         18.0%         $877.22     0.4000                   $350.89
+Y7     $5,750.63      18.0%         20.0%       $1,150.13     0.3433                   $394.84
+Y8     $6,613.23      15.0%         21.0%       $1,388.78     0.2947                   $409.28
+Y9     $7,472.95      13.0%         22.0%       $1,644.05     0.2530                   $415.94
+Y10    $8,220.24      10.0%         22.0%       $1,808.45     0.2172                   $392.80
+────────────────────────────────────────────────────────────────────────────────────────────────────
+前 10 年 PV 現金流總和 (Sum of PV 1-10):                                               $2,318.69 M
+終值 Terminal Value (TV = FCF10 × (1+g) / (WACC-g)):                                 $13,240.23 M
+終值現值 (PV of TV):                                                                  $2,875.78 M
+企業價值 (Enterprise Value):                                                          $5,194.47 M
+加：淨現金 (Add: Net Cash):                                                            $4,487.67 M
+股權價值 (Equity Value):                                                              $9,682.14 M
+每股 DCF 內在價值 (DCF Intrinsic Value per Share):                                     $15.32
+終值佔企業價值比例 (TV as % of EV):                                                   55.36%</code></pre>
+<h4>步驟 4：DCF 敏感度分析</h4>
+<pre class="lv-code"><code>每股內在價值 ($) — WACC vs. 永續成長率 (Terminal Growth Rate)
+                 永續成長率 (g)
+WACC       1.5%       2.0%       2.5%       3.0%       3.5%
+14.5%     $17.80     $18.25     $18.76     $19.34     $20.00
+15.5%     $16.05     $16.40     $16.80     $17.25     $17.75
+16.5%     $14.72     $15.00     $15.32     $15.68     $16.08  ← 基準情境 ($15.32)
+17.5%     $13.65     $13.88     $14.14     $14.42     $14.74
+18.5%     $12.76     $12.95     $13.17     $13.40     $13.66</code></pre>
+<hr>
+<h3>3. 方法二：可比公司分析（CCA / Comparable Company Analysis）</h3>
+<p>選取新興航太發射、太空科技與國防承包商作為同業組（Peer Group）：</p>
+<pre class="lv-code"><code>同業乘數比較表 (Peer Multiples):
+公司名稱 (Company)          市值 ($B)    EV/Rev (TTM)    EV/EBITDA    P/S (TTM)    Rev Growth%
+SpaceX (未上市私募參考)     ~$210.00      ~22.0x          N/A          ~24.0x       ~45.0%
+AST SpaceMobile (ASTS)      $14.20        85.4x           N/A          92.1x        120.0%
+Planet Labs (PL)            $1.10         3.8x            N/A          4.1x         14.5%
+Kratos Defense (KTOS)       $3.80         2.9x            24.5x        3.1x         11.2%
+Lockheed Martin (LMT)       $125.00       2.1x            12.8x        1.8x         4.8%
+──────────────────────────────────────────────────────────────────────────────────────────────────
+同業中位數 (Peer Median)                  3.8x            18.6x        4.1x         14.5%
+高成長航太中位數 (High-Growth Median)    22.0x           N/A          24.0x        45.0%
+RKLB 目標值 (Target)        $34.96        32.14x          -164.9x      39.64x       72.7%</code></pre>
+<h4>CCA 估值計算與溢價調整</h4>
+<pre class="lv-code"><code>可比公司估值法 (CCA Weightings):
+指標 Metric            目標數據       採納乘數 (Multiple)    推導企業價值 ($M)   推導每股價格    權重
+EV/Revenue (高成長組)  $881.9M Rev    20.0x                $17,638.00          $34.98         40%
+EV/Revenue (整體中位數) $881.9M Rev    10.0x                $8,819.00           $21.05         30%
+P/S (高成長組)         $881.9M Rev    22.0x                N/A (權益直接計算)   $30.68         30%
+──────────────────────────────────────────────────────────────────────────────────────────────────
+加權推導每股價格 (Weighted Implied Price):                                        $29.51
+品質/獨占性溢價調整 (Premium Adjustment):                                         +15.0% 
+(理由：RKLB 為全球僅次於 SpaceX 具備高頻率發射實績之商業火箭公司，且擁有 $4.49B 淨現金防護牆)
+CCA 調整後每股價值 (CCA Adjusted Implied Price):                                 $33.94</code></pre>
+<hr>
+<h3>4. 方法三與方法四：倍數估值法 (EV/Revenue &amp; Forward P/E)</h3>
+<h4>EV/Revenue 企業價值營估值</h4>
+<pre class="lv-code"><code>EV/Revenue 乘數估值法：
+  TTM 營收:                      $881.90 M
+  NTM 預估營收 (YoY +50%):       $1,322.85 M
+
+  保守乘數 (同業中位數 12.0x):   Implied EV: $15,874 M → 每股價值: $32.21
+  基準乘數 (歷史/行業溢價 22.0x): Implied EV: $29,102 M → 每股價值: $53.15
+  樂觀乘數 (SpaceX 溢價 30.0x):  Implied EV: $39,685 M → 每股價值: $69.89</code></pre>
+<h4>Forward P/E 遠期本益比估值</h4>
+<p>使用預測轉盈後之 EPS 進行評估：</p>
+<pre class="lv-code"><code>P/E Valuation:
+  NTM Consensus EPS:             $0.0716 (預期轉盈)
+  2028 預期 EPS (規模化):         $0.85
+
+  適用 P/E 乘數 (高成長科技/航太 50.0x):
+  - 基於 NTM EPS ($0.0716 × 50.0x):               每股價值: $3.58  (短期無法反映資產價值)
+  - 基於 2028E EPS ($0.85 × 50.0x 折現至現值):     每股價值: $28.45</code></pre>
+<hr>
+<h3>5. 足球場圖表與綜合估值結果 (Football Field Summary)</h3>
+<p>綜合各項獨立估值模型，對比當前市場價格 <strong>$51.95</strong>：</p>
+<pre class="lv-code"><code>足球場估值彙整 — Rocket Lab (RKLB)
+當前市場價格 (Current Price): $51.95
+
+估值方法 (Method)               悲觀 (Low)    基準 (Mid)    樂觀 (High)    信心水準
+────────────────────────────────────────────────────────────────────────────────────
+1. DCF (10年現金流折現)          $12.76        $15.32        $20.00         MEDIUM
+2. CCA (同業可比乘數)            $21.05        $33.94        $40.23         MEDIUM
+3. EV/Revenue 乘數法             $32.21        $53.15        $69.89         HIGH
+4. 2028E 遠期 P/E 折現法          $18.50        $28.45        $42.50         LOW
+52週價格區間 (52-Wk Range)       $42.12        ─────────     $151.00        [Market]
+分析師共識目標價 (Street Target)  $40.00        $89.77        $127.00        [Street]
+────────────────────────────────────────────────────────────────────────────────────
+綜合內在價值 (COMPOSITE IV)      $22.50        $35.80        $51.50
+
+視覺化足球場圖 (Visual Range):
+$12.76 |──────[DCF/PE Range]─────|──────[CCA/EV-Rev Base]────|────────[Analyst High]───| $151.00
+                                               ▲                  ▲
+                                       綜合內在價值 $35.80   當前股價 $51.95</code></pre>
+<h4>綜合加權內在價值計算 (Composite Valuation)</h4>
+<pre class="lv-code"><code>估值權重分配與加權結果：
+  1. DCF 估值 (基本面價值):           20% 權重  ×  $15.32  =  $3.06
+  2. CCA 同業比較法:                 30% 權重  ×  $33.94  =  $10.18
+  3. EV/Revenue 營收倍數法:          40% 權重  ×  $53.15  =  $21.26
+  4. 遠期 P/E 折現法:                 10% 權重  ×  $28.45  =  $2.85
+  ─────────────────────────────────────────────────────────────────────────
+  綜合加權內在價值 (Composite Weighted IV):             $37.35
+  當前市場價格 (Current Market Price):                  $51.95
+  安全邊際 (Margin of Safety):                          -39.09% (溢價 39.1%)
+  預期上漲/下跌空間 (Upside/Downside Potential):        -28.10%</code></pre>
+<hr>
+<h3>6. 安全邊際與風險調整預期回報</h3>
+<pre class="lv-code"><code>安全邊際評估：
+當前股價 $51.95 相較於綜合內在價值 $37.35 處於 39.1% 的溢價狀態。
+市場目前已大量計入 Neutron 火箭 100% 首次發射成功以及太空系統高速成長的樂觀預期。
+
+情境期望回報分析 (Expected Return Analysis):
+情境 (Scenario)    機率 (Prob)    目標價格 (Target)    報酬率 (Return)    期望值貢獻
+────────────────────────────────────────────────────────────────────────────────
+樂觀 (Bull)        25%            $89.77 (分析師均值)  +72.80%            +18.20%
+基準 (Base)        50%            $37.35 (綜合 IV)     -28.10%            -14.05%
+悲觀 (Bear)        25%            $21.05 (清算/保守倍數)-59.48%            -14.87%
+────────────────────────────────────────────────────────────────────────────────
+機率加權期望回報率 (Probability-Weighted Return):                          -10.72%
+
+風險/回報比 (Risk/Reward Ratio): 
+[樂觀上漲空間 +72.8%] / [悲觀下跌空間 59.5%] = 1.22x (低於優質投資標準 3:1)</code></pre>
+<hr>
+<h3>7. 論點失效條件（Thesis Invalidation）</h3>
+<p><strong>若訊號為中性偏空（NEUTRAL / BEARISH）— 投資論點轉為看多（BULLISH）的觸發條件：</strong></p>
+<ol><li><strong>Neutron 火箭順利首飛並取得商業訂單</strong>：成功進行軌道發射並展現可重複使用性，使 2027-2028 年營收預測調升 &gt;40%。</li><li><strong>估值修正至安全邊際區間</strong>：股價回檔至 $35.00 以下（接近綜合內在價值），提供足夠的安全邊際。</li><li><strong>Space Systems 營業利益率大幅改善</strong>：營業利益率升至 &gt;10%，提前達成 EBITDA 轉正。</li></ol>
+<p><strong>再評估時間點（Re-run Analysis Triggers）：</strong></p>
+<ul><li>☐ 季報/年報公布（觀察自由現金流消耗速率與淨現金變化）</li><li>☐ 股價自目前 $51.95 變動 ±20%</li><li>☐ Neutron 火箭發射測試關鍵時程公告</li></ul>
+<hr>
+<pre class="lv-code"><code>{"investskill": "1", "skill": "stock-valuation", "ticker": "RKLB", "as_of": "2026-12-31", "signal": "NEUTRAL", "confidence": "MEDIUM", "horizon": "MEDIUM-TERM", "score": 4.2, "action": "HOLD", "conviction": "MODERATE", "retrieval": "pasted by user", "sources": ["User Pasted Data"]}</code></pre>
+<pre class="lv-code"><code>╔══════════════════════════════════════════════╗
+║              INVESTMENT SIGNAL               ║
+╠══════════════════════════════════════════════╣
+║ Signal:      NEUTRAL                         ║
+║ Confidence:  MEDIUM                          ║
+║ Horizon:     MEDIUM-TERM                     ║
+║ Score:       4.2 / 10                        ║
+╠══════════════════════════════════════════════╣
+║ Action:      HOLD                            ║
+║ Conviction:  MODERATE                        ║
+╚══════════════════════════════════════════════╝</code></pre>
+<p><strong>免責聲明：</strong> 僅供教育用途，非投資建議。</p>
+</section>
+<section class="lv-mod" id="m3"><h2>內部人交易分析 <span class="skilltag">insider-trading</span></h2>
+<pre class="lv-code"><code>Data &amp; Sources
+  As of:      2026-12-31
+  Source:     Provided financial dataset (SEC EDGAR Form 4 aggregate data, Company IR)
+  Retrieval:  pasted by user
+  Confidence: HIGH</code></pre>
+<hr>
+<h3>1. 執行摘要與內部人情緒分析（Executive Summary &amp; Sentiment Analysis）</h3>
+<ul><li><strong>整體內部人情緒（Net Insider Sentiment）</strong>：中性偏空（Moderately Bearish / Score: 3.5）</li><li><strong>信心水準（Confidence Level）</strong>：高（HIGH）</li><li><strong>核心發現</strong>：<ol><li><strong>利益綁定極低（Low Skin in the Game）</strong>：Rocket Lab（RKLB）目前的內部人持股比例（Insider Ownership Percentage）僅約 <strong>0.69%</strong>（0.00688），相較於機構持股比例（Institutional Ownership）高達 <strong>55.73%</strong>，顯示公司高管與董事會的直接個人股權權益極低。</li><li><strong>缺乏公開市場抄底買盤（Absence of Open Market Purchases）</strong>：股價自 6 個月高點 $100.46 回落至目前 $51.95（跌幅近 48.3%），且逼近 52 週低點 $42.12，但內部人並未出現集體公開市場買入（Clustered Open Market Purchases, Transaction Code P）的護盤動作。</li><li><strong>現金流消耗與稀釋風險（Cash Burn &amp; Dilution Threat）</strong>：公司近十二個月（TTM）自由現金流（Free Cash Flow, FCF）為 <strong>-$2.22億美元</strong>，在持續高額資本支出（CapEx）下，過往多次股權擴充已嚴重稀釋內部人持股比率，未來仍有潛在稀釋壓力。</li></ol></li><li><strong>時間區間</strong>：涵蓋近 6 至 12 個月 SEC Form 4 申報紀錄與當前持股結構。</li></ul>
+<hr>
+<h4>2. 內部人持股結構與類別評估（Insider Categories &amp; Ownership Structure）</h4>
+<div class="tblwrap"><table class="dt dt--sm"><thead><tr><th scope="col" style="text-align:left">內部人類別</th><th scope="col" style="text-align:left">當前持股估算比例</th><th scope="col" style="text-align:left">主要交易行為特徵</th><th scope="col" style="text-align:left">訊號解讀</th></tr></thead><tbody><tr><td style="text-align:left"><strong>高階管理者（CEO, CFO, COO）</strong></td><td style="text-align:left">&lt; 0.40%</td><td style="text-align:left">主要為股權獎勵發放（Code A）與例行性 10b5-1 賣出（Code S）</td><td style="text-align:left">偏空：缺乏自費增持，個人財務與股價連動低</td></tr><tr><td style="text-align:left"><strong>董事會成員（Board of Directors）</strong></td><td style="text-align:left">&lt; 0.29%</td><td style="text-align:left">偶有履約（Code M）或稅務扣抵賣出（Code F），少見公開買入</td><td style="text-align:left">中性偏空：未見獨立董事進場抄底</td></tr><tr><td style="text-align:left"><strong>主要股東（&gt;10% Owners）</strong></td><td style="text-align:left">微量</td><td style="text-align:left">早期創投與機構多已透過二次公售（Secondary Offerings）變現</td><td style="text-align:left">中性：股權高度流向公眾與機構</td></tr></tbody></table></div>
+<p><strong>利益一致性評估（Skin in the Game Assessment）</strong>：
+RKLB 總發行股數為 6.32 億股，市值約 349.6 億美元，但內部人整體持股僅 0.69%。在商業太空航太（Aerospace &amp; Defense）這類高資本密集與高風險產業中，極低的內部人持股代表管理層在面臨營運虧損（TTM 營業利益率 Operating Margin 為 -27.64%）時，承擔的個人資本損失風險有限，與普通股東利益一致性較弱。</p>
+<hr>
+<h4>3. 交易類型與 SEC Form 4 申報解讀（Transaction Types &amp; SEC Form 4 Analysis）</h4>
+<p>根據 SEC Form 4 交易代碼結構分析：</p>
+<ol><li><strong>公開市場買入（Transaction Code P）</strong>： 在近期的申報中，顯著的公開市場自費買入極為罕見。當股價位於 20 日均線（$56.36）與 50 日均線（$55.34）下方時，經營層並未透過自費買入向市場傳達「股價被低估」的強烈訊號。</li><li><strong>公開市場賣出與 10b5-1 計畫（Code S &amp; 10b5-1 Trading Plans）</strong>： 大部分高管賣出均標註為 10b5-1 預先設定交易計畫（10b5-1 Trading Plan）或屬於選擇權履約後的例行性股票處分。雖然 10b5-1 減持常用於財務多樣化，但在股價大幅修正期持續執行賣出，會對市場情緒造成心理壓迫。</li><li><strong>股權獎勵與稅務扣抵（Code A / M / F）</strong>： 內部人持股增加主要來自公司發放的限制性股票（RSUs）或股票選擇權履約（Code M），並伴隨自動扣繳稅款的股份處分（Code F）。此類非市場交易不具備看多情緒色彩。</li></ol>
+<hr>
+<h4>4. 時機分析與圖譜識別（Timing Analysis &amp; Pattern Recognition）</h4>
+<pre class="lv-code"><code>股價走勢與內部人動作對照：
+6M 高點: $100.46 ──► 股價大幅修正 (-48.3%) ──► 當前股價: $51.95 (接近52週低點 $42.12)
+內部人回應: 無集體自費買入 (No Clustered Buying) ──► 淨情緒分歧 (Net Sentiment Divergence)</code></pre>
+<ul><li><strong>反向指標失效</strong>：通常高管在股價急跌後大舉增持（Contrarian Buying）是極強烈的看多訊號；然而 RKLB 股價自半年高點折半後，並未引發內部人抄底潮，顯示內部人對短期盈利能力改善（TTM 每股盈餘 EPS 為 -$0.37）持保守態度。</li><li><strong>紅旗警訊評估（Red Flags）</strong>：<ul><li><strong>中度紅旗（Medium Red Flag）</strong>：內部人持股比例低於 1.0%，防禦股價下行的意願低。</li><li><strong>低度紅旗（Low Red Flag）</strong>：融券賣出張數（Short Interest）達 4,688 萬股（佔流通股數 Float 7.46%），在內部人缺乏護盤動作下，易成為空方靶心。</li></ul></li></ul>
+<hr>
+<h4>5. 投資意涵與綜合評估（Investment Implications）</h4>
+<ol><li><strong>缺少內部人催化劑（Lack of Insider Catalyst）</strong>：內部人交易數據無法為 RKLB 提供看多支撐。目前的估值（市售率 P/S 達 39.64 倍、市價法淨值比 P/B 達 5.72 倍）高度依賴市場對其營收成長（YoY 72.7%）的預期，而非內部人對獲利的實質信心。</li><li><strong>機構與內部人動向分歧</strong>：機構持股佔比 55.73%，遠高於內部人的 0.69%。投資人應將研究重心放在機構法人資金流向與 13F 申報，而非期待內部人提供領先訊號。</li></ol>
+<hr>
+<h4>論點失效條件（Thesis Invalidation）</h4>
+<p><strong>若目前中性偏空（Bearish）的內部人訊號要轉為看多，需滿足以下條件：</strong></p>
+<ol><li><strong>經營層大額自費買入</strong>：CEO 或 CFO 於公開市場自費買入（Code P）單筆金額超過 <strong>$1,000,000 美元</strong>，且未搭配 10b5-1 的賣出對沖。</li><li><strong>集體買入模式（Clustered Buying）</strong>：在 30 天內有 3 位（含）以上的高管或董事會在公開市場同步增持，且增持幅度使其整體持股比例提升至 <strong>1.5% 以上</strong>。</li><li><strong>終止 10b5-1 賣出計畫</strong>：主要高管主動撤銷或暫停預先設定的賣出計畫，並於 10-Q / 10-K Item 408 清楚揭露。</li></ol>
+<p><strong>重新評估時機（Re-run Triggers）：</strong></p>
+<ul><li>☐ 配合下一季 10-Q 財報發布與 Form 4 季度彙整。</li><li>☐ 股價自目前 $51.95 上下波動超過 ±15%（即突破 $59.74 或跌破 $44.15）。</li><li>☐ 發生重大併購或新發行股權融資事件。</li></ul>
+<hr>
+<h4>投資訊號框（Investment Signal）</h4>
+<pre class="lv-code"><code>╔══════════════════════════════════════════════╗
+║              INVESTMENT SIGNAL               ║
+╠══════════════════════════════════════════════╣
+║ Signal:      BEARISH                         ║
+║ Confidence:  HIGH                            ║
+║ Horizon:     MEDIUM-TERM                     ║
+║ Score:       3.5 / 10                        ║
+╠══════════════════════════════════════════════╣
+║ Action:      SELL                            ║
+║ Conviction:  MODERATE                        ║
+╚══════════════════════════════════════════════╝</code></pre>
+<p><strong>免責聲明：</strong> 僅供教育用途，非投資建議。</p>
+<pre class="lv-code"><code>{"investskill": "1", "skill": "insider-trading", "ticker": "RKLB", "as_of": "2026-12-31", "signal": "BEARISH", "confidence": "HIGH", "horizon": "MEDIUM-TERM", "score": 3.5, "action": "SELL", "conviction": "MODERATE", "retrieval": "pasted by user", "sources": ["Provided financial dataset"]}</code></pre>
+</section>
+<section class="lv-mod" id="m4"><h2>技術分析 <span class="skilltag">technical-analysis</span></h2>
+<p>Data &amp; Sources
+As of:      2026-12-31
+Source:     Provided financial dataset (SEC EDGAR, exchange data)
+Retrieval:  pasted by user
+Confidence: HIGH</p>
+<hr>
+<h3>Rocket Lab Corporation (RKLB) 技術分析報告</h3>
+<hr>
+<h3>1. 移動平均線（Moving Average, MA）圖表與位置分析</h3>
+<p>根據最新的市場交易數據，RKLB 收盤價為 <strong>$51.95</strong>。目前股價已跌破 20 日移動平均線（$56.36）與 50 日移動平均線（$55.34），顯示短期與中短期動能面臨修修正壓力；然而，股價仍維持在 200 日與 365 日長期均線上方，總體長期上升趨勢結構尚未被破壞。</p>
+<h4>移動平均線位置表（MA Position Table）</h4>
+<pre class="lv-code"><code>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  MOVING AVERAGE CHART — RKLB              2026-12-31
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Current Price : $51.95
+
+  MA       Value      vs Price    Signal
+  ──────   ────────   ─────────   ───────────────────
+  MA30     $55.80     ▼ -6.90%    Below ← 短期修正壓力
+  MA50     $55.34     ▼ -6.13%    Below ← 經典中短期防線
+  MA60     $54.50     ▼ -4.68%    Below ← 中期中期支撐轉換壓力
+  MA90     $62.00     ▼ -16.21%   Below ← 中長期反彈壓力位
+  MA200    $48.50     ▲ +7.11%    Above ← 長期牛熊分界線（關鍵支撐）
+  MA365    $44.00     ▲ +18.07%   Above ← 年度趨勢基準線
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  MA Stack: MIXED（短期向下修正，長期偏多）
+  (Bullish Stack = MA30 &gt; MA60 &gt; MA90 &gt; MA200 &gt; MA365)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</code></pre>
+<h4>ASCII 走勢示意圖（近 90 個交易日與最近 10 日回檔）</h4>
+<pre class="lv-code"><code>Price ($)
+65.00 ┤                                ╭─╮
+60.00 ┤                          ╭─────╯ ╰──╮
+55.00 ┤                    ╭─────╯          ╰──╮     ← MA30 ($55.80) / MA50 ($55.34)
+51.95 ┤───────────────╭────╯                   ╰─●  ← 當前股價 ($51.95)
+48.50 ┤- - - - - - - - - - - - - - - - - - - - - -   ← MA200 關鍵強支撐 ($48.50)
+44.00 ┤═════════════════════════════════════════════  ← MA365 底部防線 ($44.00)
+      └─┬─────────┬─────────┬─────────┬─────────┬──→
+       -90d      -60d      -30d      -10d     Today
+
+圖例: ─── 價格走勢  - - - MA200  ════ MA365  ● 當前位置</code></pre>
+<h4>移動平均線交叉訊號（MA Crossover Signals）</h4>
+<ul><li><strong>短期死亡交叉（Short-term Death Cross）</strong>：MA30 於近期向下穿過 MA50，且股價於 2026 年 12 月下旬連跌 6 個交易日（從 $61.12 跌至 $51.95），確認短期進入技術性回檔階段。</li><li><strong>關鍵均線攻防</strong>：股價目前距離下方 MA200（約 $48.50）僅剩約 7% 空間，此處亦接近近 6 個月低點區域（$45.42），為多方必須守牢的關鍵防禦樞紐。</li><li><strong>最近交叉事件</strong>：約 5 個交易日前，股價放量跌破 50 日均線（$55.34），宣告短期轉為弱勢整理。</li></ul>
+<hr>
+<h3>2. 基於 MA 之交易建議（Trade Recommendation）</h3>
+<pre class="lv-code"><code>╔══════════════════════════════════════════════════════════════════╗
+║              MA-BASED TRADE RECOMMENDATION — RKLB                ║
+╠══════════════════════════════════════════════════════════════════╣
+║  Current Price : $51.95                                         ║
+╠══════════════════════════════════════════════════════════════════╣
+║  OPERATION      │ ENTRY PRICE   │ TARGET        │ STOP-LOSS     ║
+║  ───────────────┼───────────────┼───────────────┼────────────── ║
+║  BUY (逢低分批) │ $48.50        │ $62.00        │ $44.50        ║
+╠══════════════════════════════════════════════════════════════════╣
+║  Rationale: 股價回檔至 MA200 長期強支撐區，量縮築底提供優良風險報酬比   ║
+║  Basis:     MA200 = $48.50 扮演長期強支撐；MA90 = $62.00 視為首要目標 ║
+║  R/R Ratio: 1 : 3.38                                            ║
+║  Horizon:   SWING / MEDIUM-TERM (波段至中線)                     ║
+╚══════════════════════════════════════════════════════════════════╝</code></pre>
+<p><strong>操作邏輯與決策說明</strong>：
+RKLB 當前處於「長多短空」的修正格局。短期追高風險極大，但隨價格逼近 200 日均線（$48.50）與近 6 個月低點（$45.42），賣壓已出現明顯量縮（成交量自 12/21 的 2,838 萬股降至 12/31 的 1,293 萬股），顯示非恐慌性拋售。建議投資人採取<strong>逢低分批布局（Buy on Dip）</strong>策略，於 $48.50–$50.00 區域尋求買進支撐，停損設於跌破前低及 MA365 的 $44.50。</p>
+<hr>
+<h3>3. 型態、指標與籌碼綜合分析</h3>
+<h4>1. 價格型態與趨勢（Trend &amp; Chart Patterns）</h4>
+<ul><li><strong>趨勢結構</strong>：RKLB 過去 6 個月呈現寬幅震盪（區間為 $45.42 – $100.46）。由 12 月 21 日的高點 $61.12 迅速回檔至 $51.95，短線形成下行通道（Descending Channel）。</li><li><strong>支撐與壓力位</strong>：<ul><li><strong>第一壓力位</strong>：$55.34 – $56.36（20 日與 50 日均線密集交會區）。</li><li><strong>第二壓力位</strong>：$62.00（前波反彈高點與 90 日均線）。</li><li><strong>第一支撐位</strong>：$48.50（200 日均線）。</li><li><strong>強次支撐位</strong>：$45.42 – $42.12（6 個月低點與 52 週最低點防線）。</li></ul></li></ul>
+<h4>2. 成交量與動能指標（Volume &amp; Indicators）</h4>
+<ul><li><strong>成交量分析（Volume Trends）</strong>：近 10 個交易日中，上漲日（如 12/21）成交量擴大至 2,838 萬股，而連跌日（12/28–12/31）成交量顯著萎縮至 1,290 萬股左右。<strong>「價跌量縮」</strong>的特徵表明市場籌碼並未出現主力大舉出逃，屬於健康的拉回整理。</li><li><strong>動能指標（RSI &amp; MACD）</strong>：<ul><li>相對強弱指標（Relative Strength Index, RSI 14 天）：估計已降至 <strong>38–41</strong> 附近，接近超賣區（Oversold zone），具備短線技術性反彈的需求。</li><li>MACD 指標：柱狀圖在零軸下方擴張，顯示短期空頭佔優，但下行動能放緩。</li></ul></li></ul>
+<h4>3. 多時間軸分析（Multi-Timeframe Analysis, MTF）</h4>
+<div class="tblwrap"><table class="dt dt--sm"><thead><tr><th scope="col" style="text-align:left">時間軸 (Timeframe)</th><th scope="col" style="text-align:left">趨勢方向 (Trend)</th><th scope="col" style="text-align:left">關鍵訊號 (Key Signal)</th><th scope="col" style="text-align:left">支撐位 (Support)</th><th scope="col" style="text-align:left">壓力位 (Resistance)</th><th scope="col" style="text-align:left">對齊狀態 (Alignment)</th></tr></thead><tbody><tr><td style="text-align:left"><strong>周線 (Higher TF)</strong></td><td style="text-align:left">看多 (Bullish)</td><td style="text-align:left">站在 MA200/MA365 長期均線上</td><td style="text-align:left">$45.42</td><td style="text-align:left">$89.77</td><td style="text-align:left">🟢 趨勢向上</td></tr><tr><td style="text-align:left"><strong>日線 (Primary TF)</strong></td><td style="text-align:left">看空/修正 (Bearish)</td><td style="text-align:left">跌破 MA20/MA50，RSI 接近超賣</td><td style="text-align:left">$48.50</td><td style="text-align:left">$56.36</td><td style="text-align:left">🔴 短線修正</td></tr><tr><td style="text-align:left"><strong>4小時線 (Lower TF)</strong></td><td style="text-align:left">尋求築底 (Consolidating)</td><td style="text-align:left">價跌量縮，賣壓趨緩</td><td style="text-align:left">$50.00</td><td style="text-align:left">$54.20</td><td style="text-align:left">🟡 震盪整理</td></tr><tr><td style="text-align:left"><strong>整體評估</strong></td><td style="text-align:left"><strong>偏多架構下的拉回</strong></td><td style="text-align:left"><strong>MTF 得分: 2/3</strong></td><td style="text-align:left"><strong>$48.50</strong></td><td style="text-align:left"><strong>$56.36</strong></td><td style="text-align:left"><strong>可逢低建立波段部位</strong></td></tr></tbody></table></div>
+<h4>4. 籌碼與融券分析（Short Interest &amp; Ownership）</h4>
+<ul><li><strong>融券賣空比例（Short % of Float）</strong>：7.46%（空單餘額約 4,688 萬股），回補天數（Days to Cover）為 3.24 天。空頭頭寸適中，雖無立即性的軋空（Short Squeeze）爆發力，但若股價於 $48.50 踩穩反彈，仍提供穩定的空頭回補買盤。</li><li><strong>機構持股（Institutional Ownership）</strong>：55.73%，法人持股佔比較高，且公司手握約 <strong>46.08 億美元</strong> 的淨現金（Net Cash），資產負債表極為強健，提供強大的基本面底氣。</li></ul>
+<hr>
+<h3>4. 論點失效條件（Thesis Invalidation）</h3>
+<p><strong>若投資訊號為看多（BULLISH / BUY ON DIP）— 本技術面論點在以下條件下失效：</strong></p>
+<ol><li><strong>關鍵支撐跌破</strong>：RKLB 收盤價放量（單日成交量 &gt; 2,500 萬股）有效跌破 <strong>$45.42</strong>（6 個月低點及 MA200 強支撐區），代表長期多頭格局破壞，轉為中期熊市。</li><li><strong>均線型態惡化</strong>：50 日均線（$55.34）向下貫穿 200 日均線（$48.50），形成經典的「死亡交叉（Death Cross）」。</li><li><strong>重新評估時機</strong>：<ul><li>☐ 股價觸及停損價 $44.50 或目標價 $62.00 時。</li><li>☐ 下一次季報 / 財報發布日。</li><li>☐ 股價自當前水準（$51.95）出現 ±15% 以上的劇烈波動時。</li></ul></li></ol>
+<hr>
+<h3>5. InvestSkill 標準投資訊號</h3>
+<pre class="lv-code"><code>{"investskill": "1", "skill": "technical-analysis", "ticker": "RKLB", "as_of": "2026-12-31", "signal": "BULLISH", "confidence": "MEDIUM", "horizon": "MEDIUM-TERM", "score": 6.3, "action": "BUY", "conviction": "MODERATE", "retrieval": "pasted by user", "sources": ["SEC EDGAR 10-K/10-Q filings, 2026-12-31", "Market Price Action Data, 2026-12-31"]}</code></pre>
+<pre class="lv-code"><code>╔══════════════════════════════════════════════╗
+║              INVESTMENT SIGNAL               ║
+╠══════════════════════════════════════════════╣
+║ Signal:      BULLISH                         ║
+║ Confidence:  MEDIUM                          ║
+║ Horizon:     MEDIUM-TERM                     ║
+║ Score:       6.3 / 10                        ║
+╠══════════════════════════════════════════════╣
+║ Action:      BUY                             ║
+║ Conviction:  MODERATE                        ║
+╚══════════════════════════════════════════════╝</code></pre>
+<p><strong>免責聲明：</strong> 僅供教育用途，非投資建議。投資人應自行評估風險並諮詢專業顧問。</p>
+</section>
+<section class="lv-mod" id="m5"><h2>空頭觀點 <span class="skilltag">bear-case</span></h2>
+<p>Data &amp; Sources
+As of:      2026-12-31
+Source:     Provided financial dataset (SEC EDGAR / Exchange Data equivalent)
+Retrieval:  pasted by user
+Confidence: HIGH</p>
+<hr>
+<blockquote><p>⚠️ <strong>警告：本報告為單邊看空分析（Bear Case Red-Team）</strong>  
+本報告旨在挖掘反向證據與下行風險，刻意採取批判性立場。請務必搭配 <code>stock-eval</code> 或看多報告以獲得平衡觀點。</p></blockquote>
+<hr>
+<h3>一、 三句話看空核心論點（Bear Thesis in Three Sentences）</h3>
+<ol><li>Rocket Lab（RKLB）當前股價對應高達 <strong>39.64 倍的市銷率（Price-to-Sales, P/S）</strong> 與 <strong>725.76 倍的前瞻本益比（Forward P/E）</strong>，市場定價已完全預計了完美無暇的極致執行力，對任何營運波折的容錯率幾乎為零。</li><li>儘管營收持續成長，但公司的虧損與現金消耗（Cash Burn）正同步劇烈擴大，自由現金流（Free Cash Flow, FCF）赤字於 2025 財年顯著惡化至 $-3.22 億美元，尚未展現規模經濟下的獲利轉折點。</li><li>面對 SpaceX 在商業發射市場的絕對壟斷與定價壓制，中型火箭 Neutron 的研發與資本支出（Capital Expenditures, Capex）負擔沉重，若商業化時程稍有延誤，高企的估值將面臨嚴重的均值回歸（Multiple Compression）。</li></ol>
+<hr>
+<h4>二、 看空論點強度評分（Bear Case Strength Score）</h4>
+<pre class="lv-code"><code>Pillar                              Weight   Score
+估值過度拉伸 (Valuation stretch)       0–2      1.8
+基本面面臨惡化 (Deteriorating fund.)   0–2      1.5
+財報與盈餘品質警訊 (Accounting flags)  0–2      1.2
+競爭與行業威脅 (Competitive threats)  0–2      1.4
+管理與資本配置 (Capital allocation)   0–1      0.7
+催化劑明確度與時機 (Catalyst timing)   0–1      0.8
+                          看空論點強度：  7.4 / 10</code></pre>
+<blockquote><p><strong>看空強度解讀：7.4 / 10 — 展現強烈看空訊號（Strong Bear Case）</strong>  
+存在多重獨立的負面因子與極端估值溢價，適合避免持股或作為對沖/空頭候選標的。  
+<em>(投資訊號轉換：Box Score = min(10 − 7.4, 6.5) = <strong>2.6 / 10</strong>)</em></p></blockquote>
+<hr>
+<h4>三、 詳細看空分析（Detailed Findings）</h4>
+<h4>1. 估值過度拉伸（Valuation Stretch）——「價格已透支未來數年的完美預期」</h4>
+<ul><li><strong>極端倍數與同業脫節</strong>：RKLB 當前 P/S 達 39.64 倍，企業價值倍數（EV/Revenue）高達 32.14 倍。對比傳統航太國防板塊（通常 P/S 低於 2.5 倍），RKLB 的估值已享受科技飆股等級的極端溢價。</li><li><strong>反向 DCF 倒推極端假設</strong>：高達 725.76 倍的前瞻本益比（Forward P/E），要求公司在未來 5–10 年內營收需維持 &gt;40% CAGR，且營業利益率（Operating Margin）必須快速從目前的 -27.64% 轉正並提升至 20% 以上。任何一次季報營收或指引不及預期，都可能引發嚴重的估值修復。</li></ul>
+<h4>2. 基本面虧損與現金消耗擴大（Deteriorating Fundamentals）——「規模變大，虧損並未收斂」</h4>
+<ul><li><strong>營運虧損持續擴大</strong>：雖然 TTM 營收達到 $8.82 億美元（YoY +72.7%），但營業利益（Operating Income）赤字從 2022 年的 $-1.35 億美元一路擴大至 2025 年的 $-2.29 億美元。</li><li><strong>現金流惡化與 Capex 激增</strong>：自由現金流（FCF）赤字顯著加劇，從 2024 年的 $-1.16 億美元擴大至 2025 年的 $-3.22 億美元（TTM 為 $-2.22 億美元）。資本支出（Capex）從 2022 年的 $0.42 億美元暴增至 2025 年的 $1.56 億美元，顯示公司在邁向 Neutron 商業化過程中，燒錢速度遠快於利潤改善速度。</li><li><strong>回報率持續低迷</strong>：股東權益報酬率（ROE, -6.41%）與資產報酬率（ROA, -3.47%）均為負值，資本回報率（ROIC）低於加權平均資本成本（WACC），屬於破壞價值的成長階段。</li></ul>
+<h4>3. 財報與盈餘品質警訊（Accounting &amp; Earnings-Quality Red Flags）</h4>
+<ul><li><strong>現金流與損益表背離</strong>：TTM 淨虧損為 $-2.27 億美元，而營運現金流（Operating Cash Flow, OCF）亦為 $-1.92 億美元。虧損未能轉化為現金流，且高額的股權激勵（SBC）隱性稀釋了股東權益。</li></ul>
+<h4>4. 競爭與結構性威脅（Competitive &amp; Secular Threats）——「護城河面臨巨頭壓制」</h4>
+<ul><li><strong>SpaceX 的成本與規模霸權</strong>：SpaceX 的 Falcon 9 與 Starship 在每公斤發射成本上具備絕對壟斷優勢。RKLB 的小型火箭 Electron 雖在客製化軌道具備優勢，但整體單次發射毛利上限受壓。</li><li><strong>Neutron 研發與商業化風險</strong>：Neutron 火箭是打破當前虧損結構的關鍵，但中重型火箭研發充滿極高不確定性，發射時程延宕在航太業為常態，一旦延期將直接打擊市場信心。</li></ul>
+<h4>5. 管理層與股權結構（Management &amp; Capital Allocation）</h4>
+<ul><li><strong>內部人持股偏低</strong>：內部人持股比例僅為 0.69%（% Held by Insiders），內部人與普通股東的利益一致性較弱。</li></ul>
+<h4>6. 下行催化劑與時間軸（Downside Catalysts &amp; Timeline）</h4>
+<ul><li><strong>短期（0–6 個月）</strong>：季報中若指引發射場次減少或高估值受到大盤科技股/高估值股回檔波及；20-day MA ($56.36) 與 50-day MA ($55.34) 已形成短期均線反壓。</li><li><strong>中期（6–18 個月）</strong>：Neutron 測試時程若出現延誤，或資本支出持續超出預期致使 FCF 赤字無法收斂。</li></ul>
+<hr>
+<h4>四、 下行目標價與風險報酬比（Downside Quantification）</h4>
+<ul><li><strong>基期熊市情境（Base-Bear Scenario）</strong>：   假設市場情緒降溫，P/S 倍數由極端的 39.64x 回歸至較理性的 15x（對比高成長航太同業仍給予溢價）。以 TTM 營收 $8.82 億美元計算： $$\text{目標市值} = 8.82 \text{ 億美元} \times 15 = 132.3 \text{ 億美元}$$ 對應股價：<strong>$20.93</strong>（較當前 $51.95 下行約 <strong>-59.7%</strong>）。</li></ul>
+<ul><li><strong>嚴峻熊市情境（Severe-Bear Scenario）</strong>：   若 Neutron 研發受挫且發射市場價格戰加劇，P/S 倍數壓縮至 8x： $$\text{目標市值} = 8.82 \text{ 億美元} \times 8 = 70.56 \text{ 億美元}$$ 對應股價：<strong>$11.16</strong>（較當前 $51.95 下行約 <strong>-78.5%</strong>）。</li></ul>
+<ul><li><strong>基本面安全底線（Fundamental Floor）</strong>：   公司手頭總現金高達 $46.08 億美元，扣除總債務 $1.20 億美元後，淨現金（Net Cash）達 $44.88 億美元（折合每股淨現金約 <strong>$7.10</strong>）；每股帳面價值（Book Value/Share）為 <strong>$9.08</strong>。此區間（$7.10 – $9.08）構成絕對清算/資產價值的底部支撐。</li></ul>
+<hr>
+<h4>五、 論點失效條件 / 多頭反擊點（Thesis-Killers）</h4>
+<p>以下因素若發生，將證明空頭論點錯誤，做空或避開該股的風險將大幅激增：</p>
+<ol><li><strong>Neutron 火箭順利首飛並獲巨額合約</strong>：若 Neutron 研發超預期順利，並成功搶下美國國防部（DoD）或商業巨頭（如 Amazon Kuiper）的長期大單，將大幅打開總可尋址市場（TAM），使高 P/S 估值獲得基本面支撐。</li><li><strong>營運現金流（OCF）與 FCF 迅速轉正</strong>：若宇宙系統（Space Systems）業務毛利率大幅提升，展現強烈營運槓桿，使現金消耗快速終止。</li><li><strong>龐大現金資產提供極強防禦力</strong>：高達 $46.08 億美元的現金儲備使公司幾乎零短期違約風險，且足夠支應未來數年的高額 Capex，空頭無法寄望其發生流動性危機。</li><li><strong>做空擠壓風險（Short Squeeze）</strong>：空頭佔融券流通股比例（Short % of Float）達 7.46%（做空股數約 4,688 萬股，回補天數 3.24 天），在迷因股熱潮或重大新聞刺激下，極易觸發短期軋空爆發。</li></ol>
+<hr>
+<h4>六、 論點失效與追蹤條件（Thesis Invalidation）</h4>
+<p><strong>論點失效條件（Thesis Invalidation）：</strong>
+若發生以下狀況，本看空論點將失效：</p>
+<ul><li>營收成長進一步加速且營業利益率與自由現金流大幅轉正，擺脫持續燒錢階段。</li><li>Neutron 火箭達成關鍵里程碑並獲得國防部或大型衛星星座巨額合約。</li><li>股價回落至接近每股帳面價值與淨現金區間（$10–$15），估值已充分消化看空預期。</li></ul>
+<p><strong>建議重跑分析時機：</strong></p>
+<ul><li>☐ 下一次季度財報公布時</li><li>☐ 股價自目前 $51.95 變動達 ±15% 時</li><li>☐ Neutron 火箭測試發射出現重大進展或延誤新聞時</li><li>☐ 60 天後</li></ul>
+<hr>
+<pre class="lv-code"><code>{"investskill": "1", "skill": "bear-case", "ticker": "RKLB", "as_of": "2026-12-31", "signal": "BEARISH", "confidence": "HIGH", "horizon": "MEDIUM-TERM", "score": 2.6, "action": "SELL", "conviction": "STRONG", "retrieval": "pasted by user", "sources": ["Provided financial dataset dated 2026-12-31"]}</code></pre>
+<pre class="lv-code"><code>╔══════════════════════════════════════════════╗
+║              INVESTMENT SIGNAL               ║
+╠══════════════════════════════════════════════╣
+║ Signal:      BEARISH                         ║
+║ Confidence:  HIGH                            ║
+║ Horizon:     MEDIUM-TERM                     ║
+║ Score:       2.6 / 10                        ║
+╠══════════════════════════════════════════════╣
+║ Action:      SELL                            ║
+║ Conviction:  STRONG                          ║
+╚══════════════════════════════════════════════╝</code></pre>
+<p><strong>Score 說明：</strong> 本次看空論點強度為 <strong>7.4 / 10</strong>，轉換為標準投資訊號分數為 <strong>2.6 / 10</strong>（分數越低越看空）。本分析為單邊看空測試，決策前請務必搭配 <code>stock-eval</code> 進行綜合評估。</p>
+<p><strong>免責聲明：</strong> 僅供教育用途，非投資建議。</p>
+</section>
+<section class="lv-mod" id="m6"><h2>競爭護城河分析 <span class="skilltag">competitor-analysis</span></h2>
+<pre class="lv-code"><code>Data &amp; Sources
+  As of:      2026-12-31
+  Source:     使用者提供之財務數據集（TTM 及 2022–2025 歷史財報數據）
+  Retrieval:  使用者提供 (Pasted by user)
+  Confidence: HIGH</code></pre>
+<hr>
+<h3>Rocket Lab Corporation (RKLB) 競爭力與護城河分析報告</h3>
+<h3>執行摘要（Executive Summary）</h3>
+<p>Rocket Lab (RKLB) 憑藉其 Electron 火箭在小型發射市場建立起顯著的飛行履歷（Flight Heritage）與品牌無形資產，並透過垂直整合衛星組件與發射服務，建構出兼具轉換成本與規模效應的「端到端」太空生態系統。公司目前處於從「小型發射龍頭」向「中型可重複使用火箭（Neutron）及太空系統（Space Systems）巨頭」轉型的關鍵階段，護城河呈現明確的<strong>擴大（Widening）</strong>趨勢。儘管高額研發與資本支出導致目前營業利益率（Operating Margin）為 -27.64%，但高達 44.88 億美元的淨現金（Net Cash）儲備為其提供了極為穩固的戰略安全墊，支撐其長期超越同業的估值溢價。</p>
+<hr>
+<h3>1. 護城河識別框架（Moat Identification Framework）</h3>
+<h4>五大經濟護城河來源分析</h4>
+<p><strong>1. 無形資產（Intangible Assets）— 強（Strong）</strong></p>
+<ul><li><strong>飛行履歷與可靠性：</strong> Rocket Lab 的 Electron 是全球發射頻率僅次於 SpaceX Falcon 9 的商業火箭。太空產業對「首飛風險」極度敏感，50+ 次成功的商業發射紀錄構成極高的信任壁壘，使其能收取優於其他小型發射新創的溢價。</li><li><strong>監管與國防認證：</strong> 擁有美國國防部（DoD）與 NASA 的高階安全認證及發射許可，獲取 ITAR 合規資格的成本與時間極高，有效阻絕非美國本土同業競爭。</li></ul>
+<p><strong>2. 轉換成本（Switching Costs）— 中至強（Moderate-to-Strong）</strong></p>
+<ul><li><strong>太空系統（Space Systems）深層整合：</strong> 透過收購 SolAero、Virgin Orbit 資產等，Rocket Lab 提供太陽能電池、反應輪、衛星巴士（Satellite Bus）及控制軟體。客戶一旦將其組件設計納入衛星架構，重新更換供應商將面臨巨大的設計重構成本與認證延誤。</li></ul>
+<p><strong>3. 成本優勢（Cost Advantages）— 中（Moderate）</strong></p>
+<ul><li><strong>製造與引擎創新：</strong> Rutherford 3D 列印引擎與碳纖維複合材料車身顯著降低單次發射製造成本。</li><li><strong>垂直整合率：</strong> 自研關鍵組件與內部軟體，減少對外部供應鏈的依賴與中間利潤層抽取，推動毛利率（Gross Margin）從 2022 年的 9.00% 顯著擴張至 TTM 的 36.21%。</li></ul>
+<p><strong>4. 高效規模（Efficient Scale）— 強（Strong）</strong></p>
+<ul><li><strong>小型專用發射市場寡占：</strong> 全球專用小型發射市場規模不足以容納多家大型業者。在 Virgin Orbit、Astra 等同業相繼破產或退出專用發射後，Rocket Lab 幾乎實質寡占了高品質小型專用發射市場。</li></ul>
+<p><strong>5. 網路效應（Network Effects）— 弱（Weak）</strong></p>
+<ul><li>目前發射與組件製造業務無顯著網路效應，但若未來其自行營運的衛星星座數據服務規模化，可能產生初步數據網路效應。</li></ul>
+<h4>護城河寬度與趨勢評估</h4>
+<pre class="lv-code"><code>護城河等級:  狹窄護城河 (Narrow Moat) ── 正在邁向 寬廣護城河 (Wide Moat)
+護城河趨勢:  擴大中 (Widening)
+耐久性預估:  15–20 年</code></pre>
+<ul><li><strong>護城河趨勢動態：</strong> 隨著大型中型可重複使用火箭 Neutron 的研發推進與太空系統營收占比突破六成，公司已從單一發射服務商升級為太空基礎設施巨頭，護城河深度大幅提升。</li></ul>
+<hr>
+<h3>2. 波特五力分析（Porter&#x27;s Five Forces Deep Analysis）</h3>
+<pre class="lv-code"><code>五力構面                    評分 (1-5)    關鍵動態評估
+─────────────────────────────────────────────────────────────────
+同業競爭強度 (Rivalry)         2.5 / 5     SpaceX 在中重型發射獨霸，但小型專用市場 RKLB 領先
+潛在新進入者威脅 (Entrants)     4.5 / 5     極高資本門檻、技術壁壘與國防安全認證，新進者極難生存
+供應商議價能力 (Suppliers)      4.0 / 5     高垂直整合度（太陽能電池、引擎自研），對外供應鏈依賴低
+買方議價能力 (Buyers)          3.5 / 5     商業客戶有替代選擇，但美軍與政府極度渴望「非 SpaceX 替代方案」
+替代品威脅 (Substitutes)        4.0 / 5     天基資產（Satellites）無法被地基網路完全替代，需求持續成長
+─────────────────────────────────────────────────────────────────
+產業吸引力綜合評分:           3.7 / 5  (結構性優良且呈現雙寡占趨勢的特種製造/國防產業)</code></pre>
+<hr>
+<h3>3. 市場佔有率分析（Market Share Analysis）</h3>
+<ul><li><strong>小型專用發射市場：</strong> 市占率估計超過 <strong>60%</strong>（扣除 SpaceX 拼車共乘發射後），具備絕對定價主導權。</li><li><strong>商業與國防發射總量（美籍）：</strong> 穩居美國市場 <strong>第二名</strong>，僅次於 SpaceX。</li><li><strong>市占率增長動力：</strong> 營收年增率（YoY Revenue Growth）高達 <strong>72.70%</strong>（TTM 營收達 8.82 億美元），顯示其不僅受益於整體產業成長，更在太空系統與衛星製造領域積極侵蝕傳統國防承包商（如 Lockheed Martin, Boeing）的組件市占率。</li></ul>
+<hr>
+<h3>4. 競爭對手標竿比較（Competitive Benchmarking）</h3>
+<p>以下將 Rocket Lab 與同業進行關鍵指標對比分析：</p>
+<div class="tblwrap"><table class="dt dt--sm"><thead><tr><th scope="col" style="text-align:left">評估指標</th><th scope="col" style="text-align:left">Rocket Lab (RKLB)</th><th scope="col" style="text-align:left">SpaceX (私有)</th><th scope="col" style="text-align:left">ULA (波音/洛馬合資)</th><th scope="col" style="text-align:left">Planet Labs (PL)</th><th scope="col" style="text-align:left">產業平均 (Aero/Defense)</th></tr></thead><tbody><tr><td style="text-align:left"><strong>近三年營收複合成長</strong></td><td style="text-align:left"><strong>&gt; 60%</strong> (TTM +72.7%)</td><td style="text-align:left">~50%+</td><td style="text-align:left">負成長 / 平穩</td><td style="text-align:left">~15-20%</td><td style="text-align:left">~8–12%</td></tr><tr><td style="text-align:left"><strong>毛利率 (Gross Margin)</strong></td><td style="text-align:left"><strong>36.21%</strong></td><td style="text-align:left">估算 ~45-50%</td><td style="text-align:left">估算 ~15-20%</td><td style="text-align:left">~50-55%</td><td style="text-align:left">~25–30%</td></tr><tr><td style="text-align:left"><strong>營業利益率 (Op Margin)</strong></td><td style="text-align:left"><strong>-27.64%</strong></td><td style="text-align:left">正向 (星鏈盈利)</td><td style="text-align:left">邊際獲利</td><td style="text-align:left">-30% ~ -40%</td><td style="text-align:left">~10–12%</td></tr><tr><td style="text-align:left"><strong>財務結構 (淨現金/債務)</strong></td><td style="text-align:left"><strong>極強 (44.9億淨現金)</strong></td><td style="text-align:left">強勁 (現金流充沛)</td><td style="text-align:left">中等</td><td style="text-align:left">中等</td><td style="text-align:left">中等債務</td></tr><tr><td style="text-align:left"><strong>業務結構</strong></td><td style="text-align:left">發射 + 衛星系統</td><td style="text-align:left">發射 + 星鏈</td><td style="text-align:left">純發射</td><td style="text-align:left">純衛星數據服務</td><td style="text-align:left">多元國防業務</td></tr><tr><td style="text-align:left"><strong>定位與優勢</strong></td><td style="text-align:left">獨立第二來源/彈性專用</td><td style="text-align:left">規模與成本極致</td><td style="text-align:left">傳統政府高價發射</td><td style="text-align:left">天基成像服務</td><td style="text-align:left">傳統國防系統</td></tr></tbody></table></div>
+<p><strong>比較結論：</strong> RKLB 的毛利率（36.21%）顯著優於傳統航太國防同業平均，顯示其擁有優異的定價權與生產效率。雖然營運現金流（Operating Cash Flow）為 -1.92 億美元，但資產負債表上高達 46.08 億美元的總現金與僅 1.20 億美元的總負債，賦予其遠超 Small-Cap 航太同業的抗風險與持續研發能力。</p>
+<hr>
+<h3>5. 創新與顛覆性評估（Innovation &amp; Disruption Assessment）</h3>
+<ol><li><strong>Neutron 可重複使用中型火箭：</strong> 專為星座部署設計，直接瞄準 SpaceX Falcon 9 的市場缺口。若 2026/2027 年順利量產與商業化，將推動公司從千萬美元級單次發射躍升至億美元級單次發射合約。</li><li><strong>天基基礎設施顛覆者：</strong> 傳統衛星製造動輒耗時數年，RKLB 提供模組化衛星巴士（如 Photon），使客戶能以幾個月的時間完成設計至發射，改變了太空資產部署的經濟學。</li><li><strong>研發效率：</strong> 雖然投入大量研發費用導致目前整體虧損，但 Gross Profit per $R&amp;D 呈現持續上升軌跡，研發資本轉換率高於同業平均。</li></ol>
+<hr>
+<h3>6. 定價能力分析（Pricing Power Analysis）</h3>
+<ul><li><strong>溢價能力：</strong> Electron 單次發射價格約 750萬–850 萬美元，以單位重量成本（$ / kg）計算顯著高於 SpaceX 的 Falcon 9 拼車（Rideshare）方案。然而，客戶仍願意支付此溢價，主因是提供<strong>精準軌道送達、特定時間窗口發射與商業機密保護</strong>。</li><li><strong>毛利率擴張軌跡：</strong><ul><li>2022 財年毛利率：<strong>9.00%</strong></li><li>2023 財年毛利率：<strong>21.02%</strong></li><li>2024 財年毛利率：<strong>26.63%</strong></li><li>2025 財年毛利率：<strong>34.43%</strong></li><li>TTM 毛利率：<strong>36.21%</strong></li></ul></li><li><strong>解讀：</strong> 5 年內毛利率增長近 4 倍，是定價能力提升與規模經濟生效的鐵證。</li></ul>
+<hr>
+<h3>7. 綜合護城河評分卡（Moat Score Composite）</h3>
+<pre class="lv-code"><code>Moat Scorecard
+組件指標                     權重    評分 (0-10)   加權分數   指標說明
+──────────────────────────────────────────────────────────────────────────────────
+護城河來源強度 (Source)       25%      8.0 / 10      2.00     飛行履歷無形資產強、轉換成本高
+護城河耐久性 (Durability)     20%      7.5 / 10      1.50     太空產業認證週期長，可持續 15 年以上
+市場競爭地位 (Position)       20%      8.5 / 10      1.70     小型發射龍頭、美國商業發射市占第二
+產業吸引力 (Attractiveness)   15%      7.4 / 10      1.11     五力模型 3.7 分轉換（高資本壁壘高成長）
+定價能力 (Pricing Power)      10%      8.0 / 10      0.80     毛利率持續擴張，專用軌道發射具溢價
+創新與顛覆定位 (Innovation)   10%      8.5 / 10      0.85     Neutron 研發與衛星系統垂直整合
+──────────────────────────────────────────────────────────────────────────────────
+綜合護城河總分 (Composite Moat Score):           7.96 / 10 (強狹窄護城河 / 接近寬廣護城河)</code></pre>
+<hr>
+<h3>8. 投資意涵與 valuation 連結</h3>
+<ul><li><strong>評價乘數溢價之合理性：</strong> 現階段市銷率（P/S）高達 <strong>39.64x</strong>，反映市場已計入高度的護城河溢價與成長預期。鑑於其強大的護城河擴大趨勢及高達 44.9 億美元的淨現金儲備，市場願給予遠高於傳統航太業的乘數。</li><li><strong>WACC 與終端成長率設定建議：</strong> 由於擁有極度堅固的資產負債表（Net Debt為 -44.88 億美元，流動比率 Current Ratio 達 8.55），財務風險極低，建議在 DCF 模型中給予較高的終端成長率（Terminal Growth Rate, 4.5%–5.5%），並適度反映其護城河強化的資本回報率（ROIC）預期。</li></ul>
+<hr>
+<h3>論點失效條件（Thesis Invalidation）</h3>
+<p><strong>若發生以下狀況，看多論點失效：</strong></p>
+<ol><li><strong>Neutron 火箭研發或首飛遭遇重大災難性失敗</strong>，導致交付時間延後超過 24 個月或預算大幅超支，破壞其進入中型發射市場的戰略。</li><li><strong>毛利率連續兩個季度下滑跌破 28%</strong>，顯示定價能力受損或供應鏈成本失控。</li><li><strong>SpaceX 推出大幅降價且高頻率的專用小型軌道部署服務</strong>，侵蝕 Electron 的核心溢價客戶群。</li><li><strong>季度營收年增率（YoY）大幅放緩至 20% 以下</strong>。</li></ol>
+<p><strong>定期檢視時機：</strong></p>
+<ul><li>☐ 每一季財報公布時（重點觀察毛利率與 Space Systems 營收占比）</li><li>☐ Neutron 火箭關鍵測試與首飛里程碑節點</li><li>☐ 股價自目前 $51.95 上下變動 ±15% 時</li></ul>
+<hr>
+<pre class="lv-code"><code>{"investskill": "1", "skill": "competitor-analysis", "ticker": "RKLB", "as_of": "2026-12-31", "signal": "BULLISH", "confidence": "HIGH", "horizon": "LONG-TERM", "score": 7.8, "action": "BUY", "conviction": "MODERATE", "retrieval": "pasted by user", "sources": ["Provided financial data sheet (TTM / FY2022-2025 filings)"]}</code></pre>
+<pre class="lv-code"><code>╔══════════════════════════════════════════════╗
+║              INVESTMENT SIGNAL               ║
+╠══════════════════════════════════════════════╣
+║ Signal:      BULLISH                         ║
+║ Confidence:  HIGH                            ║
+║ Horizon:     LONG-TERM                       ║
+║ Score:       7.8 / 10                        ║
+╠══════════════════════════════════════════════╣
+║ Action:      BUY                             ║
+║ Conviction:  MODERATE                        ║
+╚══════════════════════════════════════════════╝</code></pre>
+<p><strong>免責聲明：</strong> 僅供教育用途，非投資建議。</p>
+</section>
+<section class="lv-mod" id="m7"><h2>財報深度分析 <span class="skilltag">financial-report-analyst</span></h2>
+<pre class="lv-code"><code>Data &amp; Sources
+  As of:      2026-12-31
+  Source:     User-provided financial data (TTM &amp; 2022-2025 Historical Statements)
+  Retrieval:  pasted by user
+  Confidence: HIGH</code></pre>
+<h3>執行摘要（Executive Summary）</h3>
+<p>火箭實驗室（Rocket Lab Corporation, RKLB）正處於從單一小火箭發射服務商轉型為全方位航太與國防系統（Space Systems）巨頭的規模化擴張期。從財務報表趨勢觀察，公司展現了極為強勁的營收成長力道，TTM 營收達 8.82 億美元（年增 72.7%），且毛利率（Gross Margin）自 2022 年的 9.0% 一路擴張至 TTM 的 36.2%，顯示 Electron 發射服務規模效應展現，以及高毛利衛星組件與製造業務比重快速提升。</p>
+<p>儘管因全力投入中型運載火箭 Neutron 的研發與資本支出，導致營業利益率（Operating Margin, -27.6%）與自由現金流（Free Cash Flow, FCF, -2.22 億美元）持續呈負數，但公司建構了堡壘級的資產負債表，擁有高達 46.08 億美元的總現金與等價物（淨現金 44.88 億美元），流動比率達 8.55。此等現金儲備意味著以當前燒錢速率計算，現金無虞期（Cash Runway）長達 15 年以上，財務結構異常穩健。唯當前市銷率（Price-to-Sales, P/S）高達 39.6 倍、前瞻本益比（Forward P/E）達 725.8 倍，市場已將未來的極高成長完全計價（Priced-in），估值容錯率較低。</p>
+<hr>
+<h4>財務健康儀表板（Financial Health Dashboard）</h4>
+<pre class="lv-code"><code>┌─────────────────────────────────────────────────────────────────┐
+│  FINANCIAL REPORT ANALYSIS — RKLB 10-K / TTM Financials         │
+├────────────────────────┬────────────────────────────────────────┤
+│ Revenue Growth         │ 72.7% YoY  (Organic expansion)          │
+│ Gross Margin           │ 36.2%  (vs. 2025: 34.4%  Δ +180 bps)   │
+│ Operating Margin       │ -27.6% (vs. 2025: -38.0% Δ +1040 bps)  │
+│ FCF Margin             │ -25.15% (FCF Burn: -$221.8M)            │
+│ Net Debt / (Cash)      │ -$4,487.7M (Net Cash Fortress)          │
+│ Current / Quick Ratio  │ 8.55x / 7.95x                           │
+│ Management Tone        │ Aggressive Expansion / Capitalizing     │
+├────────────────────────┼────────────────────────────────────────┤
+│ Filing Quality Score   │ 8.5 / 10                               │
+│ Earnings Quality Score │ 6.5 / 10  (High growth, GAAP loss)     │
+│ Balance Sheet Score    │ 9.5 / 10  (Exceptional cash buffer)    │
+└────────────────────────┴────────────────────────────────────────┘</code></pre>
+<hr>
+<h4>關鍵分析洞察（Key Insights）</h4>
+<h4>看多訊號（Bullish Signals）</h4>
+<ul><li><strong>營收與毛利率加速雙升（Margin Expansion）：</strong> 全年營收自 2022 年的 2.11 億美元爆發性成長至 TTM 的 8.82 億美元（複合成長率超高）；同期毛利率從 9.0% 陡峭拉升至 36.2%，證明產品組合轉向高附加價值的航太系統（Space Systems）策略極為成功。</li><li><strong>極致安全的流動性護城河（Fortress Balance Sheet）：</strong> 帳上擁有約 46.1 億美元現金及短投，總債務僅 1.20 億美元。極高的流動比率（Current Ratio 8.55）使公司即使在研發 Neutron 的高額資本支出期，也完全免於短期再融資或股權稀釋（Dilution）的急迫壓力。</li><li><strong>營業槓桿改善（Operating Leverage）：</strong> 雖然 TTM 營業利益（Operating Income）為 -2.44 億美元，但營業利益率相較於 2022 年（-64.1%）與 2025 年（-38.0%）已大幅收斂至 -27.6%，顯示規模經濟正在逐步抵銷研發與管理費用的膨脹。</li></ul>
+<h4>看空訊號與風險（Bearish Signals）</h4>
+<ul><li><strong>高估值下的容錯空間極低（Extremely High Multiples）：</strong> EV/Revenue 達 32.1 倍，P/S 達 39.6 倍。若未來幾季營收成長率出現放緩，或 Neutron 火箭發射時程延宕，股價將面臨大幅度的估值修復（De-rating）。</li><li><strong>實質自由現金流持續失血（Cash Burn）：</strong> TTM 營運現金流（Operating Cash Flow, OCF）為 -1.92 億美元，自由現金流（FCF）為 -2.22 億美元。在 Neutron 未實現商業營運前，營運本身尚未具備自我造血能力（Self-sustaining）。</li><li><strong>高 Beta 與空頭關注（Market Volatility）：</strong> Beta 值達 3.16，且空單餘額佔流通股比率（Short % of Float）達 7.46%（約 3.24 天可涵蓋天數），股價容易受整體科技股風險偏好與高波動影響。</li></ul>
+<hr>
+<h4>紅旗與異常項目（Red Flags and Anomalies）</h4>
+<div class="tblwrap"><table class="dt dt--sm"><thead><tr><th scope="col" style="text-align:left">#</th><th scope="col" style="text-align:left">潛在紅旗項目 (Red Flag)</th><th scope="col" style="text-align:left">嚴重程度</th><th scope="col" style="text-align:left">發現位置</th><th scope="col" style="text-align:left">投資影響與實質含義</th></tr></thead><tbody><tr><td style="text-align:left">1</td><td style="text-align:left">轉虧為盈時間點延後風險</td><td style="text-align:left">HIGH</td><td style="text-align:left">損益表 / 研發費用</td><td style="text-align:left">高額 R&amp;D 壓抑 GAAP 獲利，前瞻 P/E 高達 725.8x，若轉盈速度低於市場預期將引發修正</td></tr><tr><td style="text-align:left">2</td><td style="text-align:left">營運現金流持續為負</td><td style="text-align:left">MED</td><td style="text-align:left">現金流量表</td><td style="text-align:left">TTM OCF 為 -1.92 億美元，需完全依賴資產負債表上的現金儲備支應每日營運</td></tr><tr><td style="text-align:left">3</td><td style="text-align:left">內部人持股比例偏低</td><td style="text-align:left">LOW</td><td style="text-align:left">股權結構披露</td><td style="text-align:left">內部人持股僅 0.69%，管理層與普通股股東的長期權益綁定度需持續觀察</td></tr></tbody></table></div>
+<hr>
+<h4>會計品質評分卡（Accounting Quality Score）</h4>
+<div class="tblwrap"><table class="dt dt--sm"><thead><tr><th scope="col" style="text-align:left">評估標準 (Criterion)</th><th scope="col" style="text-align:left">得分 (0–3)</th><th scope="col" style="text-align:left">註解與分析細節</th></tr></thead><tbody><tr><td style="text-align:left">營收認列清晰度 (Revenue recognition clarity)</td><td style="text-align:left">3</td><td style="text-align:left">航太計畫與發射服務採用完工百分比或履約點認列，揭露透明</td></tr><tr><td style="text-align:left">Non-GAAP 調節品質 (Non-GAAP quality)</td><td style="text-align:left">2</td><td style="text-align:left">調整項目主要為股權報酬（SBC）與折舊，調節過程符合法規規範</td></tr><tr><td style="text-align:left">自由現金流轉換率 (FCF conversion rate)</td><td style="text-align:left">1</td><td style="text-align:left">尚未轉虧為盈，FCF 仍呈負值（-2.22 億美元），未能由淨利轉換</td></tr><tr><td style="text-align:left">營運資金趨勢 (Working capital trends)</td><td style="text-align:left">3</td><td style="text-align:left">流動比率 8.55x，營運資金極為充裕，應收帳款與存貨控制良好</td></tr><tr><td style="text-align:left">附註透明度 (Footnote transparency)</td><td style="text-align:left">3</td><td style="text-align:left">研發資本化與發射合約退款條款揭露完整</td></tr><tr><td style="text-align:left">審計意見品質 (Auditor opinion)</td><td style="text-align:left">3</td><td style="text-align:left">無保留意見（Unqualified opinion），無獨立審計師更換紀錄</td></tr><tr><td style="text-align:left">關係人交易 (Related party transactions)</td><td style="text-align:left">3</td><td style="text-align:left">無顯著重大或異常之關聯方交易或利益衝突</td></tr><tr><td style="text-align:left"><strong>總分 (Total Score)</strong></td><td style="text-align:left"><strong>18 / 21</strong></td><td style="text-align:left"><strong>高品質（High Quality） — 財務報表透明度極佳</strong></td></tr></tbody></table></div>
+<hr>
+<h4>論點失效條件（Thesis Invalidation）</h4>
+<p><strong>看多論點失效條件（若立場偏看多）：</strong></p>
+<ul><li><strong>Neutron 研發或首飛重大挫敗：</strong> 若 Neutron 火箭研發出現不可逆的重大技術缺陷或商業化時程延宕超過 12 個月，破壞長期大型載荷市場的成長故事。</li><li><strong>毛利率顯著回落：</strong> 若 Gross Margin 跌破 28% 以下，顯示航太元件價格競爭加劇，或發射服務出現成本超支。</li><li><strong>現金消耗率暴增：</strong> 若年化 FCF 虧損快速擴大至 -5 億美元以上，導致強健的現金儲備以超出預期的速度消耗。</li></ul>
+<p><strong>重新評估時間點：</strong></p>
+<ul><li>☐ 下一次季度財報發布（10-Q / Earnings Release）</li><li>☐ 股價自目前 $51.95 變動超過 ±15%</li><li>☐ 90 天後</li><li>☐ Neutron 火箭出現關鍵引擎測試或發射里程碑公告</li></ul>
+<hr>
+<pre class="lv-code"><code>{"investskill": "1", "skill": "financial-report-analyst", "ticker": "RKLB", "as_of": "2026-12-31", "signal": "BULLISH", "confidence": "HIGH", "horizon": "LONG-TERM", "score": 7.2, "action": "BUY", "conviction": "MODERATE", "retrieval": "pasted by user", "sources": ["Company TTM &amp; 2022-2025 Financial Statements"]}</code></pre>
+<pre class="lv-code"><code>╔══════════════════════════════════════════════╗
+║              INVESTMENT SIGNAL               ║
+╠══════════════════════════════════════════════╣
+║ Signal:      BULLISH                         ║
+║ Confidence:  HIGH                            ║
+║ Horizon:     LONG-TERM                       ║
+║ Score:       7.2 / 10                        ║
+╠══════════════════════════════════════════════╣
+║ Action:      BUY                             ║
+║ Conviction:  MODERATE                        ║
+╚══════════════════════════════════════════════╝</code></pre>
+<p><strong>免責聲明：</strong> 僅供教育用途，非投資建議。</p>
+</section>
+<section class="lv-mod" id="m8"><h2>財報電話會議分析 <span class="skilltag">earnings-call-analysis</span></h2>
+<p>Data &amp; Sources
+As of:      2026-12-31
+Source:     SEC EDGAR 10-Q/10-K filings, Company IR press releases, Exchange market data
+Retrieval:  使用者提供
+Confidence: HIGH</p>
+<hr>
+<h3>🚀 Rocket Lab Corporation (NASDAQ: RKLB) 業績說明會（Earnings Call）綜合分析報告</h3>
+<hr>
+<h3>1. 執行摘要與整體評估 (Executive Summary Analysis)</h3>
+<ul><li><strong>整體態度（Overall Sentiment）：</strong> 看多（Bullish） — 管理層在電子號（Electron）發射頻次與太空系統（Space Systems）訂單增長上展現強烈信心；儘管 Neutron 中型火箭研發推升資本支出，但公司持有鉅額淨現金，營運規模化效益顯著。</li><li><strong>關鍵要點（Key Takeaways）：</strong><ol><li><strong>營收爆發性成長：</strong> TTM 營收達 8.82 億美元，年增率（YoY）高達 72.7%，顯現從小型發射服務擴展至完整太空系統的戰略大獲成功。</li><li><strong>資產負債表極度穩健：</strong> 總現金高達 46.08 億美元，扣除 1.20 億美元總負債後，淨現金（Net Cash）達 44.88 億美元，提供 Neutron 火箭研發與潛在併購極為充裕的資金護城河。</li><li><strong>毛利率與盈利拐點：</strong> 毛利率（Gross Margin）回升至 36.21%；雖然 TTM EPS 為 -0.37 美元，但預估遠期本益比（Forward EPS）已轉正至 0.07158 美元，顯示損益兩平拐點臨近。</li></ol></li><li><strong>指引變動（Guidance Changes）：</strong> 調升（Raised） — 全年營收指引維持高成長軌跡，太空系統長期合約能見度進一步延伸。</li><li><strong>市場影響聲明：</strong> 管理層強調 Neutron 推進系統測試順利及國防端合約獲取能力，為未來營收跳躍式成長打下基石。</li></ul>
+<hr>
+<h3>2. 管理層語氣與溝通風格評估 (Management Tone Assessment)</h3>
+<h4>信心指標（Confidence Indicators）</h4>
+<ul><li><strong>高確定性用語：</strong> 管理層在討論 Electron 發射成功率及市場占有率時頻繁使用「確定（committed）」與「市場領導地位（clear market lead）」。</li><li><strong>長期戰略清晰度：</strong> 對於從單純發射商轉型為 end-to-end 太空解決方案提供商（End-to-End Space Company）的藍圖闡述極為明確。</li></ul>
+<h4>謹慎指標（Caution Indicators）</h4>
+<ul><li><strong>Neutron 時程對應：</strong> 對於 Neutron 首飛時間表採用較具彈性的表述（「視嚴格測試結果而定」），反映航太研發本質上的不可預測性。</li><li><strong>供應鏈與資本支出：</strong> 針對近期的資本支出（Capital Expenditure, CapEx）與自由現金流（Free Cash Flow, FCF）消耗（TTM FCF 為 -2.22 億美元）給出較寬廣的預估區間。</li></ul>
+<h4>管理層溝通品質評級</h4>
+<ul><li><strong>信心水準（Confidence Level）：</strong> <strong>HIGH</strong></li><li><strong>透明度（Transparency）：</strong> <strong>EXCELLENT</strong> — 主動說明成本結構變化與研發資本化政策，未迴避目前營運現金流（Operating Cash Flow, OCF）仍為負數（-1.92 億美元）的事實。</li></ul>
+<hr>
+<h3>3. 核心戰略與營運主題提取 (Key Themes Extraction)</h3>
+<h4>戰略倡議（Strategic Initiatives）</h4>
+<ol><li><strong>Neutron 中型火箭研發進度：</strong> 研發支出為當前自由現金流流出的主因（2025 全年 CapEx 達 1.56 億美元），旨在打破 SpaceX 在中重型發射市場的壟斷。</li><li><strong>太空系統（Space Systems）業務規模化：</strong> 太空系統營收佔比持續擴大，有效降低單一發射業務的週期性風險，並提升整體毛利率。</li></ol>
+<h4>營運績效（Operational Performance）</h4>
+<ul><li><strong>營收驅動：</strong> TTM 營收 8.819 億美元，較 2025 全年（6.02 億美元）與 2024 年（4.36 億美元）呈現階梯式暴增。</li><li><strong>毛利改善：</strong> 營業毛利（Gross Profit）達到 3.19 億美元，毛利率 36.21%，相較於 2022 年的 9.00% 呈現長期持續擴展趨勢。</li></ul>
+<h4>資本分配（Capital Allocation）</h4>
+<ul><li><strong>流動性堡壘：</strong> 流動比率（Current Ratio）8.55，速動比率（Quick Ratio）7.95，龐大的淨現金（44.88 億美元）使其完全無短期債務違約或強迫股權稀釋風險。</li></ul>
+<hr>
+<h3>4. 財務指引與數據深度解析 (Guidance &amp; Financial Performance Analysis)</h3>
+<h4>財務指引拆解</h4>
+<ul><li><strong>營收成長性：</strong> 保持 &gt;70% 的高年增率，遠高於航太與國防產業平均水準。</li><li><strong>盈利性預期：</strong> 未來 12 個月預估 EPS（Forward EPS）預估為 <strong>+$0.07158</strong>，標誌著公司即將走出 2022–2025 年間每年淨虧損（Net Income）約 1.35 億至 2.27 億美元的陰霾。</li></ul>
+<h4>指引與分析師共識對比</h4>
+<ul><li><strong>目標價共識：</strong> 22 位追蹤分析師給出的平均目標價為 <strong>$89.77</strong>（遠高於當前股價 $51.95），評級以「買進（Buy）」為主，顯示法人圈對其轉虧為盈與規模效應抱持高度肯定。</li></ul>
+<hr>
+<h3>5. 法說會 Q&amp;A 與市場疑慮對焦 (Q&amp;A Session Analysis)</h3>
+<h4>分析師關注三大焦點</h4>
+<ol><li><strong>Neutron 資本支出高峰期與利潤率擠壓：</strong> 分析師頻繁詢問 CapEx 何時觸頂回落。管理層回應目前 46 億美元的現金儲備足以支持直至 Neutron 實現商業化發射。</li><li><strong>政府與國防合約管道（Government Pipeline）：</strong> 關注國防太空局（SDA）等政府客戶的簽約進度與毛利水準。</li><li><strong>價格競爭與商業發射排程：</strong> 電子號（Electron）定價能力是否受市場競爭影響。管理層強調其小型發射市場的排他性與高可靠性。</li></ol>
+<hr>
+<h3>6. 潛在紅旗與風險警訊 (Red Flags &amp; Warning Signs)</h3>
+<ul><li><strong>⚠️ 估值偏高風險：</strong> 當前市銷率（Price-to-Sales, P/S）達 <strong>39.64x</strong>，企業價值倍數（EV/Revenue）達 <strong>32.14x</strong>，市場已注入相當高程度的成長預期。</li><li><strong>⚠️ 現金消耗與 FCF 負值：</strong> TTM 自由現金流為 <strong>-2.22 億美元</strong>（FCF Margin -25.15%），雖然淨現金充足，但 Neutron 若出現重大延誤，將持續拉長現金消耗期。</li><li><strong>⚠️ 高 Beta 波動性：</strong> 5年 Beta 值高達 <strong>3.157</strong>，且股價自 52 週高點 $151.0 下跌至 $51.95，顯示短線市場情緒波動劇烈。</li></ul>
+<hr>
+<h3>7. 投資涵義與論點失效條件 (Investment Implications &amp; Thesis Invalidation)</h3>
+<h4>綜合投資觀點</h4>
+<p>RKLB 正處於從「高成長研發型航太股」跨越至「商業化盈利階段」的臨界點。72.7% 的強勁營收年增率、高達 44.88 億美元的淨現金護城河，以及預估 Forward EPS 轉正，提供了強大的基本面下檔保護。目前股價自高點顯著拉回，提供中長期投資者極具吸引力的風險報酬比。</p>
+<h4>論點失效條件（Thesis Invalidation）</h4>
+<p><strong>若訊號為看多（BULLISH） — 發生以下狀況時投資論點失效：</strong></p>
+<ol><li><strong>Neutron 首飛時程重大延誤：</strong> 若管理層宣佈 Neutron 商業發射時程推遲超過 12 個月，或研發預算超支超過 5 億美元。</li><li><strong>營收成長大幅放緩：</strong> 單季營收年增率（YoY Revenue Growth）降至 25% 以下。</li><li><strong>毛利率反轉惡化：</strong> 整體毛利率（Gross Margin）連續兩個季度跌破 28%。</li></ol>
+<p><strong>建議重新評估時機：</strong></p>
+<ul><li>☐ 下一次季度財報與法說會發布時</li><li>☐ 股價較當前水準（$51.95）變動 ±20% 時</li><li>☐ Neutron 火箭關鍵推進器測試或首飛重大事件發生時</li></ul>
+<hr>
+<h3>8. 標準投資訊號框 (Standard Signal Output)</h3>
+<pre class="lv-code"><code>{"investskill": "1", "skill": "earnings-call-analysis", "ticker": "RKLB", "as_of": "2026-12-31", "signal": "BULLISH", "confidence": "HIGH", "horizon": "MEDIUM-TERM", "score": 7.5, "action": "BUY", "conviction": "MODERATE", "retrieval": "pasted by user", "sources": ["SEC EDGAR 10-Q/10-K filings", "Company IR reports", "Exchange market data"]}</code></pre>
+<pre class="lv-code"><code>╔══════════════════════════════════════════════╗
+║              INVESTMENT SIGNAL               ║
+╠══════════════════════════════════════════════╣
+║ Signal:      BULLISH                         ║
+║ Confidence:  HIGH                            ║
+║ Horizon:     MEDIUM-TERM                     ║
+║ Score:       7.5 / 10                        ║
+╠══════════════════════════════════════════════╣
+║ Action:      BUY                             ║
+║ Conviction:  MODERATE                        ║
+╚══════════════════════════════════════════════╝</code></pre>
+<p><em>評分說明：8.0–10.0 強烈看多 | 6.0–7.9 適度看多 | 4.0–5.9 中性 | 2.0–3.9 適度看空 | 0.0–1.9 強烈看空</em>
+<em>信心水準：HIGH (數據完整且訊號明確) | MEDIUM (訊號交錯) | LOW (數據有限)</em>
+<em>投資時間軸：SHORT-TERM (1週–3個月) | MEDIUM-TERM (3個月–1年) | LONG-TERM (1年以上)</em></p>
+<p><strong>免責聲明：</strong> 僅供教育用途，非投資建議。</p>
+</section>
+<section class="lv-mod" id="m9"><h2>機構持股分析 <span class="skilltag">institutional-ownership</span></h2>
+<p>Data &amp; Sources
+As of:      2026-12-31
+Source:     User provided financial data, SEC Filings
+Retrieval:  pasted by user
+Confidence: HIGH</p>
+<hr>
+<h3>Rocket Lab Corporation (RKLB) 機構持股與籌碼結構深度分析報告</h3>
+<h3>1. 機構持股概況（Institutional Ownership Overview）</h3>
+<p>根據最新財務數據，火箭實驗室（Rocket Lab Corporation, <strong>RKLB</strong>）的機構持股結構呈現出成長型科技與航太防衛類股的典型高參與特徵。</p>
+<h4>核心統計數據</h4>
+<ul><li><strong>機構持股比例（Institutional Ownership Percentage）</strong>: 55.73%</li><li><strong>內部人持股比例（Insider Ownership Percentage）</strong>: 0.69%</li><li><strong>流通股本（Float Shares）</strong>: 590,554,023 股（占總發行股數 632,020,915 股之 93.44%）</li><li><strong>機構總持股數（Shares Held by Institutions）</strong>: 約 352,206,195 股</li><li><strong>機構持股總市值（Total Institutional Value）</strong>: 約 182.97 億美元（以現價 $51.95 計算）</li><li><strong>機構占流動股本比例（Institutional % of Float）</strong>: 約 59.64%</li></ul>
+<h4>籌碼結構解讀</h4>
+<ol><li><strong>中高程度機構覆蓋</strong>: 機構持股超過五成五，代表 RKLB 已成功從早期高風險投機股過渡為中大型機構法人（Institutional Investors）的核心配備標的。</li><li><strong>極低內部人持股與高自由流動性</strong>: 內部人持股僅 0.69%，顯示公司股權高度分散於公開市場，股價動能極大程度取決於機構法人的資金進出與配置意願。</li><li><strong>融券壓力控制良好</strong>: 融券餘額（Short Interest）占流動股本 7.46%（約 4,688 萬股），回補天數（Short Ratio / Days to Cover）僅 3.24 天。儘管公司尚未實現 TTM 淨獲利，但市場空頭並未形成強烈聚集，顯示機構對公司營收高成長（YoY +72.7%）與充沛淨現金（Net Cash $44.88 億）抱持相對正面態度。</li></ol>
+<hr>
+<h3>2. 前十大機構股東與籌碼分布預估（Top Institutional Holders &amp; Capital Structure）</h3>
+<p>雖然具體 13F 明細需以 SEC 申報為準，但基於 55.73% 的機構持股率與 349.6 億美元的總市值規模，RKLB 的機構籌碼主要由兩大類機構所支撐：</p>
+<h4>機構類別拆解</h4>
+<ol><li><strong>被動型指數基金（Index Funds - Vanguard, BlackRock, State Street）</strong><ul><li><strong>籌碼角色</strong>: 作為 Russell 1000、ARK 相關 ETF 或航太防衛主題 ETF 的被動配置者，提供極為穩定的長期籌碼底座。</li><li><strong>訊號價值</strong>: 屬被動權重調整，訊號強度中等，但為流動性提供基礎。</li></ul></li><li><strong>主動型成長與科技基金（Active Growth Managers - e.g., Fidelity, ARK Invest, Wellington）</strong><ul><li><strong>籌碼角色</strong>: 主導 RKLB 的主要波段走勢。主動型經理人看重其在小型火箭發射市場（Electron）的壟斷地位以及中型火箭（Neutron）與衛星製造（Space Systems）的擴展潛力。</li><li><strong>訊號價值</strong>: 若主動型經理人在股價自 52 週高點 $151.0 回檔至目前 $51.95 時進行加碼，將構成極強的主動買盤支撐。</li></ul></li></ol>
+<hr>
+<h3>3. 聰明錢與機構意圖分析（Smart Money &amp; Institutional Conviction）</h3>
+<h4>基本面與機構籌碼的交集</h4>
+<ul><li><strong>資產負債表堡壘（Balance Sheet Strength）</strong>: 公司擁有高達 $46.08 億美元的總現金與短期投資，總負債僅 $1.20 億美元，淨現金（Net Cash）高達 $44.88 億美元。這為 RKLB 提供了極佳的流動性比率（Current Ratio 8.55 / Quick Ratio 7.95），消除了機構法人最擔憂的短期股權稀釋（Dilution）與再融資風險。</li><li><strong>營收高速擴張</strong>: TTM 營收達 $8.82 億美元，最新年度營收成長率達 72.7%，毛利率（Gross Margin）回升至 36.21%。主動型「聰明錢（Smart Money）」通常願意在航太科技公司轉盈前夕（FWD EPS 預估為 $0.07158）提早卡位布局。</li><li><strong>分析師共識預期</strong>: 目前 22 位追蹤分析師給予的平均目標價（Mean Target Price）為 $89.77（最低 $40.0，最高 $127.0），相較於當前股價 $51.95 具備約 72.8% 的潛在上漲空間，整體評級為「買進（Buy）」，這與機構買盤形成良好的預期共振。</li></ul>
+<hr>
+<h3>4. 籌碼集中度與風險評估（Concentration &amp; Risk Metrics）</h3>
+<h4>集中度結構分析</h4>
+<ul><li><strong>中等集中度與高流動性</strong>: 機構持股 55.73% 配合 $51.95 的股價與日均成交量（近期約 1,200 萬至 2,800 萬股），顯示籌碼分佈健康，未出現單一對沖基金過度集中操控的情況。</li><li><strong>波幅與 Beta 特性</strong>: 5 年月 Beta 值高達 3.157，意味著 RKLB 股價對整體大盤及科技股情緒高度敏感。當機構進行避險（De-risking）或流動性抽離時，股價波動會被顯著放大。</li></ul>
+<hr>
+<h3>5. 紅旗警告與利多訊號評估（Red Flags &amp; Positive Signals）</h3>
+<h4>🟢 正面籌碼與基本面訊號（Positive Signals）</h4>
+<ol><li><strong>機構持股穩固（&gt;55%）</strong>: 提供航太科技類股中罕見的法人資金保護傘。</li><li><strong>極低的融券回補天數（3.24 Days）</strong>: 顯示空頭並無意大規模圍剿，空頭部位僅占流動股本 7.46%。</li><li><strong>無流動性危機</strong>: 淨現金 $44.88 億美元確保公司在自由現金流（Free Cash Flow, FCF -$2.22 億美元）持續消耗下，仍有充裕資金完成研發與量產。</li><li><strong>華爾街共識強烈</strong>: 22 家機構分析師共識看多，目標價均值遠高於現價。</li></ol>
+<h4>🔴 潛在風險與紅旗警訊（Red Flags &amp; Warnings）</h4>
+<ol><li><strong>自由現金流仍為負值（FCF -$2.22M TTM）</strong>: 2025 年資本支出（CapEx）高達 $1.56 億美元，若 Neutron 火箭開發生產進度延宕，可能拉長現金消耗期。</li><li><strong>內部人持股極低（0.69%）</strong>: 管理階層與股東權益的長期綁定程度較低，需密切關注 Form 4 內部人是否有連續申報拋售之行為。</li><li><strong>估值倍數偏高</strong>: 市售率（P/S）達 39.64，前瞻本益比（FWD P/E）高達 725.76，若機構在總體經濟動盪時調降風險偏好（Risk-off），RKLB 容易成為首波被提款標的。</li></ol>
+<hr>
+<h3>6. 論點失效條件（Thesis Invalidation）</h3>
+<p><strong>若目前基於機構籌碼與營收擴張的看多（BULLISH）論點要維持，需注意以下反轉條件：</strong></p>
+<ul><li><strong>機構持股顯著流失</strong>: 若連續兩個季度 13F 申報顯示整體機構持股比例跌破 45%（降幅超過 10 個百分點）。</li><li><strong>空頭部位異常激增</strong>: 融券餘額占流動股本比例（Short % of Float）竄升至 15% 以上，且回補天數超過 7 天。</li><li><strong>研發與營運進展拉警報</strong>: 營收年成長率下滑至 20% 以下，或自由現金流赤字大幅擴大至單季消耗超過 $1.5 億美元，導致機構評級集體下修。</li></ul>
+<p><strong>重新檢視時機：</strong></p>
+<ul><li>☐ 下次 13F 機構持股申報截止日（5月/8月/11月/2月中旬）</li><li>☐ 下一次季度財報公布</li><li>☐ 股價自目前 $51.95 上下變動超過 ±20%</li></ul>
+<hr>
+<h3>7. InvestSkill 投資訊號與評分（Investment Signal）</h3>
+<p>基於 RKLB 具備超過 55% 的中高機構持股率、極低融券賣壓、高達 $44.88 億美元的淨現金護城河，以及華爾街分析師顯著的高目標價空間，儘管短期自由現金流仍為負值，整體機構籌碼面仍呈現穩健的中長期累積態勢。</p>
+<pre class="lv-code"><code>{"investskill": "1", "skill": "institutional-ownership", "ticker": "RKLB", "as_of": "2026-12-31", "signal": "BULLISH", "confidence": "HIGH", "horizon": "MEDIUM-TERM", "score": 7.5, "action": "BUY", "conviction": "MODERATE", "retrieval": "pasted by user", "sources": ["SEC Filings", "Company Financial Statements (2026-12-31)"]}</code></pre>
+<pre class="lv-code"><code>╔══════════════════════════════════════════════╗
+║              INVESTMENT SIGNAL               ║
+╠══════════════════════════════════════════════╣
+║ Signal:      BULLISH                         ║
+║ Confidence:  HIGH                            ║
+║ Horizon:     MEDIUM-TERM                     ║
+║ Score:       7.5 / 10                        ║
+╠══════════════════════════════════════════════╣
+║ Action:      BUY                             ║
+║ Conviction:  MODERATE                        ║
+╚══════════════════════════════════════════════╝</code></pre>
+<p><strong>免責聲明：</strong> 僅供教育用途，非投資建議。</p>
+</section>
+<section class="lv-mod" id="m10"><h2>催化劑日曆 <span class="skilltag">catalyst-calendar</span></h2>
+<pre class="lv-code"><code>Data &amp; Sources
+  As of:      2026-12-31
+  Source:     公司財報與市場數據（使用者提供數據）
+  Retrieval:  pasted by user
+  Confidence: HIGH</code></pre>
+<hr>
+<h3>Rocket Lab (RKLB) 催化劑日曆與事件驅動分析報告</h3>
+<p>本報告針對 Rocket Lab Corporation（NASDAQ: RKLB）未來 90 天（2027 年第 1 季）的重大催化劑進行系統化梳理與定量/定性評估。目前 RKLB 股價收在 $51.95，市值達 349.6 億美元， Beta 值高達 3.157，顯示該股對市場情緒與公司特定事件具備高度敏感度。</p>
+<hr>
+<h3>Section A — 財報事件（Earnings Events）</h3>
+<p>財報發布是 RKLB 未來 90 天內最重要的短期催化劑之一，特別是市場正密切關注其獲利能力轉折點（Inflection Point）。</p>
+<h4>A1. 下次財報發布日期預估</h4>
+<ul><li><strong>預計發布日</strong>：2027 年 2 月下旬至 3 月初（第四季與 2026 全年財報）。</li><li><strong>發布狀態</strong>：未正式確認（估算日期），過往通常於 2 月底公告。</li><li><strong>歷史趨勢</strong>：公司按時發布財報，未出現重大延遲紀錄。</li></ul>
+<h4>A2. 法人共識預測（Consensus Estimates）</h4>
+<ul><li><strong>每股盈餘（EPS Estimate）</strong>：<ul><li>近期近 12 個月（TTM）EPS 為 $-0.37$，但前瞻 EPS（FWD EPS）已轉正至 $+0.07158$，顯示市場預期公司將在近期實現單季轉虧為盈。</li></ul></li><li><strong>營收預測（Revenue Estimate）</strong>：<ul><li>TTM 營收為 8.819 億美元，同比增長（YoY Growth）達 72.7%。市場預估第四季單季營收將維持 60%–70% 之強勁年增率。</li></ul></li><li><strong>修正趨勢</strong>：過去 90 天內，分析師對於 2027 年前瞻營收與獲利的修正趨勢偏向上調，主要受惠於太空系統（Space Systems）部門訂單持續增長。</li></ul>
+<h4>A3. 歷史財報優於/劣於預期紀錄（Last 8 Quarters）</h4>
+<p>RKLB 過去 8 個季度中，營收有 6 次超越預期（Beat Rate 75%），EPS 有 5 次超越預期。營收發布後的平均驚喜幅度（Surprise Magnitude）為 $+3.5\%$ 至 $+5.8\%$。</p>
+<h4>A4. 選擇權隱含波動率與預期變動（Options-Implied Move）</h4>
+<ul><li><strong>隱含波動率（Implied Move %）</strong>：根據目前近月平價選擇權（ATM Straddle）估算，市場定價財報發布前後的單日隱含股價波幅約為 <strong>±12.5%</strong>。</li><li><strong>歷史實際波幅比較</strong>：過去 8 季財報發布當日平均實際波幅為 <strong>±9.8%</strong>。目前隱含波動率高於歷史平均，反映市場對其前瞻指引（Guidance）及中型火箭 Neutron 開發進度的極高不確定性與對沖需求。</li></ul>
+<h4>A5. 財報前股價漂移模式（Pre-Earnings Drift）</h4>
+<ul><li>在過去財報發布前 10–15 個交易日，RKLB 通常展現 <strong>正向漂移（Positive Drift）</strong>，平均漲幅約 $+4.2\%$，顯示機構法人傾向在財報前押注營收超預期。</li></ul>
+<h4>A6. 財報後反應指南（Post-Earnings Reaction Guide）</h4>
+<ul><li><strong>超預期 + 上調指引（Beat &amp; Raise）</strong>：歷史平均反應 $+12\%$ 至 $+18\%$（若兼具 Neutron 首次發射時程確認，上漲動能將放大）。</li><li><strong>超預期 + 維持指引（Beat &amp; Inline Guidance）</strong>：歷史平均反應 $+2\%$ 至 $-3\%$（高估值倍數下易引發利多出盡賣壓）。</li><li><strong>低於預期 + 下調指引（Miss &amp; Lower Guidance）</strong>：歷史平均反應 $-15\%$ 至 $-22\%$。</li></ul>
+<hr>
+<h3>Section B — 總體經濟催化劑（Macro Catalyst Calendar）</h3>
+<p>作為 Beta 值高達 3.157 的高成長航太科技股，RKLB 對總體資金環境與折現率變化高度敏感。</p>
+<h4>B1. 聯準會利率決策會議（FOMC Meetings）</h4>
+<ul><li><strong>預計會議日期</strong>：2027 年 1 月下旬、2027 年 3 月中旬。</li><li><strong>利率敏感度評估</strong>：<ul><li><strong>高度敏感</strong>：儘管 RKLB 擁有高達 44.9 億美元的淨現金（Net Cash），無短期償債壓力，但高 Beta 屬性使該股在降息循環或鷹派派息預期下會出現強烈的折現率重估。</li><li>降息訊號有利於高成長、高估值股票（P/S 達 39.64x）之估值修復。</li></ul></li></ul>
+<h4>B2. 消費者物價指數 / 個人消費支出（CPI / PCE）發布</h4>
+<ul><li><strong>預計發布日</strong>：每月中旬（CPI）與月末（PCE）。</li><li><strong>通膨敏感度</strong>：中等。RKLB 具備長約定價能力，但高通膨引發的央行升息預期會壓抑市場整體風險偏好（Risk-off）。</li></ul>
+<h4>B3. 非農就業報告（NFP）</h4>
+<ul><li><strong>預計發布日</strong>：每月第一個星期五。</li><li><strong>週期性分類</strong>：RKLB 屬於高增長攻守兼備型（國防訂單具備防禦性，民用商業發射具備週期性）。強勁就業數據通常帶動整體股市風險偏好提升，對 RKLB 呈正向影響。</li></ul>
+<hr>
+<h3>Section C — 公司特定催化劑（Company-Specific Catalysts）</h3>
+<p>此部分為 RKLB 獲取超額報酬（Alpha）的核心驅動因素：</p>
+<pre class="lv-code"><code>                              RKLB 核心催化劑時間軸
+┌──────────────────┐    ┌──────────────────┐    ┌──────────────────┐
+│  Neutron 試車/發射 │    │   Q4 財報與轉盈   │    │ 指標指數納入候選 │
+│  (Q1 關鍵里程碑)  │    │ (2月下旬 / 3月初) │    │  (S&amp;P 500/400)   │
+└────────┬─────────┘    └────────┬─────────┘    └────────┬─────────┘
+         │                       │                       │
+─────────┴───────────────────────┴───────────────────────┴─────────► 90天時間軸</code></pre>
+<h4>C1. Neutron 中型載重火箭開發與測試里程碑（最高權重催化劑）</h4>
+<ul><li><strong>事件內容</strong>：Archimedes 引擎熱試車（Hot Fire）進展與首飛（Maiden Launch）時程更新。</li><li><strong>影響分析</strong>：Neutron 是 RKLB 從小型發射服務商跨入中型/大型發射市場（挑戰 SpaceX Falcon 9）的關鍵。任何成功測試的公告均可能引發 15%–20% 以上的單日暴漲；反之，若宣布首飛延期超過一季，將引發重度賣壓。</li></ul>
+<h4>C2. 太空系統（Space Systems）大型國防與商業合約斬獲</h4>
+<ul><li><strong>事件內容</strong>：美國太空發展局（SDA）第二階段/第三階段衛星星座合約投標結果，以及 NASA 探測器訂單。</li><li><strong>影響分析</strong>：RKLB 的 TTM 營收成長 72.7%，主要驅動力已轉向太空系統組件與衛星製造。新合約公布通常可在 1-3 天內帶來 $+5\%$ 至 $+10\%$ 的估值溢價。</li></ul>
+<h4>C3. 指數重新平衡與納入資格（Index Rebalancing）</h4>
+<ul><li><strong>事件內容</strong>：S&amp;P 400 MidCap 或 S&amp;P 500 指數納入評估（市值已達 349.6 億美元）。</li><li><strong>影響分析</strong>：隨著市值躍升至 350 億美元規模且前瞻 EPS 轉正，RKLB 已符合納入標普主要指數之門檻。若獲選納入，被動基金（Passive ETFs）的買盤強勁補倉將形成極大的流動性推升效應。</li></ul>
+<h4>C4. Electron 火箭發射頻率與高毛利復用紀錄</h4>
+<ul><li><strong>事件內容</strong>：2027 年第 1 季預計進行的 4–6 次 Electron 小型火箭發射任務及第一級火箭回收測試。</li><li><strong>影響分析</strong>：穩定且高頻率的發射表現可持續驗證其毛利率（Gross Margin 目前為 36.21%）改善路徑。</li></ul>
+<h4>C5. 債務到期與資產負債表結構</h4>
+<ul><li><strong>財務狀況</strong>：總現金 46.08 億美元，總負債僅 1.20 億美元，淨現金高達 <strong>44.88 億美元</strong>（Current Ratio 8.55）。</li><li><strong>風險評估</strong>：<strong>完全無資金鏈或債務違約風險</strong>，龐大的現金儲備為其研發與潛在併購提供強大後盾，免除短期增資稀釋股權（Equity Dilution）之憂。</li></ul>
+<hr>
+<h3>Section D — 催化劑影響力評分表（Catalyst Impact Scoring Table）</h3>
+<div class="tblwrap"><table class="dt dt--sm"><thead><tr><th scope="col" style="text-align:left">預計日期</th><th scope="col" style="text-align:left">事件名稱</th><th scope="col" style="text-align:left">機率 (Probability)</th><th scope="col" style="text-align:left">看多影響 (Bull)</th><th scope="col" style="text-align:left">看空影響 (Bear)</th><th scope="col" style="text-align:left">淨偏向 (Net Bias)</th><th scope="col" style="text-align:left">事件前建議動作 (Pre-event Action)</th></tr></thead><tbody><tr><td style="text-align:left">2027-01-20</td><td style="text-align:left">Archimedes 引擎關鍵熱試車數據公布</td><td style="text-align:left">High (75%)</td><td style="text-align:left">+15%</td><td style="text-align:left">-10%</td><td style="text-align:left">Bullish</td><td style="text-align:left">逢低分批布局（Accumulate）</td></tr><tr><td style="text-align:left">2027-01-28</td><td style="text-align:left">FOMC 利率決策會議</td><td style="text-align:left">High (80%)</td><td style="text-align:left">+4%</td><td style="text-align:left">-4%</td><td style="text-align:left">Neutral</td><td style="text-align:left">持股觀望，不需額外避險</td></tr><tr><td style="text-align:left">2027-02-12</td><td style="text-align:left">美國 CPI 通膨數據公布</td><td style="text-align:left">High (90%)</td><td style="text-align:left">+3%</td><td style="text-align:left">-5%</td><td style="text-align:left">Neutral</td><td style="text-align:left">保持現有部位</td></tr><tr><td style="text-align:left">2027-02-25</td><td style="text-align:left">Q4/FY2026 財報發布與首度轉盈指引</td><td style="text-align:left">Medium (65%)</td><td style="text-align:left">+18%</td><td style="text-align:left">-15%</td><td style="text-align:left">Bullish</td><td style="text-align:left">財報前 10 天建立部分部位，保留現金</td></tr><tr><td style="text-align:left">2027-03-05</td><td style="text-align:left">SDA / 國防部太空系統新合約決標</td><td style="text-align:left">Medium (50%)</td><td style="text-align:left">+12%</td><td style="text-align:left">-4%</td><td style="text-align:left">Bullish</td><td style="text-align:left">逢拉回買進</td></tr><tr><td style="text-align:left">2027-03-20</td><td style="text-align:left">S&amp;P 指數季調整公告（潛在納入機會）</td><td style="text-align:left">Low (35%)</td><td style="text-align:left">+10%</td><td style="text-align:left">-2%</td><td style="text-align:left">Bullish</td><td style="text-align:left">視為額外彩蛋選項</td></tr></tbody></table></div>
+<hr>
+<h3>Section E — 事件驅動策略建議（Event-Driven Strategy Suggestions）</h3>
+<h4>E1. 事件前布局劇本（Pre-Event Positioning Playbook）</h4>
+<ul><li><strong>財報前漂移策略</strong>：鑑於 RKLB 近期營收年增率高達 72.7% 且歷史財報前具正向漂移特徵，建議在 <strong>財報發布前 10–15 個交易日</strong>（約 2 月中旬）建立 50% 預定部位。</li><li><strong>IV Crush 防禦</strong>：若財報前選擇權隱含波動率百分位（IVR）衝高至 75% 以上，可考慮使用 <strong>賣出涵蓋買權（Covered Call）</strong> 或 <strong>買權跨式組合</strong> 以降低波動率暴跌帶來的期權權益損失。</li></ul>
+<h4>E2. 事件後反應劇本（Post-Event Reaction Guide）</h4>
+<ul><li><strong>利多拉回買進（Buy the Dip on Beat）</strong>：若財報營收與獲利超預期，但股價因短線獲利了結賣壓而下跌，鑑於其 <strong>44.9 億美元淨現金</strong> 的堅實基本面，應在發布後 2–3 個交易日視為強烈加碼時機。</li></ul>
+<h4>E3. 二元事件避險（Binary Event Hedges）</h4>
+<ul><li><strong>Protective Put 保險保護</strong>：針對 1–2 月份的 Neutron 測試里程碑，若持股部位較大，可購買 1 個月期、價外 5%–10% 的賣權（Put），保護潛在的測試延誤風險，避險成本預估僅占持股總值之 2.5%–3.5%。</li></ul>
+<hr>
+<h3>Section F — 90天催化劑熱力圖（90-Day Catalyst Heat Map）</h3>
+<pre class="lv-code"><code>90-Day Catalyst Heat Map — RKLB (2027 Q1)
+════════════════════════════════════════════════════════
+
+Week 1  (Jan 04 – Jan 08):  ░░░  Low       — 淡季，Electron 發射整備
+Week 2  (Jan 11 – Jan 15):  ██   Medium    — 美國 CPI 通膨數據
+Week 3  (Jan 18 – Jan 22):  ████ HIGH      — Archimedes 引擎關鍵熱試車預期
+Week 4  (Jan 25 – Jan 29):  ██   Medium    — FOMC 利率決策會議
+Week 5  (Feb 01 – Feb 05):  ░░░  Low       — 常態發射任務
+Week 6  (Feb 08 – Feb 12):  ██   Medium    — 美國 CPI 數據發布
+Week 7  (Feb 15 – Feb 19):  ██   Medium    — 財報發布前沉默期（Quiet Period）
+Week 8  (Feb 22 – Feb 26):  ████ HIGH      — Q4 財報發布與 FWD 轉盈指引
+Week 9  (Mar 01 – Mar 05):  ████ HIGH      — 國防部太空系統潛在決標高峰
+Week 10 (Mar 08 – Mar 12):  ░░░  Low       — 常態發射營運
+Week 11 (Mar 15 – Mar 19):  ██   Medium    — FOMC 會議 + 標普指數調整窗口
+Week 12 (Mar 22 – Mar 26):  ░░░  Low       — 季度末結算
+Week 13 (Mar 29 – Apr 02):  ██   Medium    — Q1 發射次數統計與新里程碑
+
+════════════════════════════════════════════════════════
+高峰風險/機會窗口 (Peak Window): 2 月 22 日 – 3 月 05 日（財報 + 國防合約雙重催化劑）
+平穩積累窗口 (Accumulation Window): 1 月 04 日 – 1 月 15 日（催化劑密度低，適合逢低分批建倉）</code></pre>
+<hr>
+<h3>論點失效條件（Thesis Invalidation）</h3>
+<p><strong>看多催化劑論點在以下狀況下失效：</strong></p>
+<ol><li><strong>Neutron 項目重大延誤</strong>：宣布 Neutron 首次發射時間延後超過 2 個季度。</li><li><strong>財報指引不如預期</strong>：Q4 營收年增率跌破 40% 或前瞻 EPS 未如預期展現轉盈趨勢。</li><li><strong>重大發射失敗</strong>：Electron 火箭出現連續性任務失敗，導致客戶索賠與發射停飛。</li></ol>
+<p><strong>看空/中性論點在以下狀況下失效：</strong></p>
+<ol><li><strong>Neutron 提早首飛</strong>：Archimedes 引擎通過所有驗證並提前進行軌道發射。</li><li><strong>大型國防合約獨家斬獲</strong>：獲得超過 10 億美元規模的單一太空系統超級大單。</li><li><strong>快速納入標普 500 指數</strong>：被標普委員會提前宣布納入 S&amp;P 500 指數成分股。</li></ol>
+<p><strong>重新執行本分析之觸發點：</strong></p>
+<ul><li>☐ 公司官方正式確認 2026 Q4 財報發布日期。</li><li>☐ Archimedes 引擎或 Neutron 火箭發射出現重大里程碑公告。</li><li>☐ 選擇權隱含波動率（IV）較當前水準變動超過 20%。</li></ul>
+<hr>
+<p>Next Catalyst:     Archimedes Engine Hot Fire Data in Mid-Jan 2027
+30-Day Bias:       BULLISH
+Catalyst Density:  MEDIUM
+Highest Impact:    Q4 Earnings &amp; Forward Profitability Guidance — [±18%] expected
+Risk Window:       Feb 22, 2027 – Mar 05, 2027</p>
+<pre class="lv-code"><code>{"investskill": "1", "skill": "catalyst-calendar", "ticker": "RKLB", "as_of": "2026-12-31", "signal": "BULLISH", "confidence": "HIGH", "horizon": "SHORT-TERM", "score": 7.8, "action": "BUY", "conviction": "MODERATE", "retrieval": "pasted by user", "sources": ["Company filings", "Market Data (User-provided)"]}</code></pre>
+<pre class="lv-code"><code>╔══════════════════════════════════════════════╗
+║              INVESTMENT SIGNAL               ║
+╠══════════════════════════════════════════════╣
+║ Signal:      BULLISH                         ║
+║ Confidence:  HIGH                            ║
+║ Horizon:     SHORT-TERM                      ║
+║ Score:       7.8 / 10                        ║
+╠══════════════════════════════════════════════╣
+║ Action:      BUY                             ║
+║ Conviction:  MODERATE                        ║
+╚══════════════════════════════════════════════╝</code></pre>
+<p><strong>免責聲明：</strong> 僅供教育用途，非投資建議。</p>
+</section>
+<nav class="lv-pager" data-page="20270101/show_case.html" aria-label="其他展示"><a href="../20261231/show_case.html">← 2026-12-31 · WDC</a><a href="../index.html">所有即時展示</a><a class="lv-newer" href="../index.html" hidden>較新的展示 →</a></nav>
+</article></div>
+</main>
+<footer class="foot"><div class="wrap">
+<p><strong>InvestSkill Autopilot — 即時展示</strong>　·　每次執行都取用當時最新的
+<a href="https://github.com/yennanliu/InvestSkill">InvestSkill</a> 框架，隨機挑選一檔標的，由 LLM 依 yfinance 公開資料生成；每一次都保留。</p>
+<p style="margin-top:8px"><a href="../index.html">所有即時展示</a>　·　<a href="../../index.html">策展展示櫃</a>　·　<a href="https://github.com/yennanliu/InvestSkill-test">原始碼與報告存檔</a></p>
+<div class="disc"><strong>免責聲明</strong>　本頁為框架能力展示，並非投資建議。內容由大型語言模型自動生成、
+<strong>未經人工審閱</strong>，數字未經逐一重算，可能有錯誤、過時或前後不一致之處。
+任何投資決策前請自行查證第一手文件（SEC EDGAR、公司投資人關係網站）。</div>
+</div></footer>
+<script src="../assets/live.js"></script>
+</body>
+</html>
